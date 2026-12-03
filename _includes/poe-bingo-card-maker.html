@@ -1,14 +1,6 @@
----
-layout: post
-title: "Edgar Allan Poe Bingo — Card Maker"
-lesson_series: edgar-allan-poe-bingo
-permalink: /edgar-allan-poe-bingo/cards
-google_fonts: ["Cinzel:wght@500;700"]
----
-
 <style>
   .cardgen-setup { background: #241c30; color: #efe6cf; border-radius: 14px; padding: 1.25rem 1.4rem 1.5rem; margin: 1rem 0 1.5rem; }
-  .cardgen-setup h2 { font-family: "Cinzel", Georgia, serif; color: #cDaf5c; color: #c8a84e; margin: 0 0 .3rem; font-size: 1.2rem; }
+  .cardgen-setup h3 { font-family: "Cinzel", Georgia, serif; color: #c8a84e; margin: 0 0 .3rem; font-size: 1.15rem; }
   .cardgen-hint { font-size: .9rem; color: #bdb2c9; margin: 0 0 1rem; }
   .cardgen-checklist { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: .4rem; margin-bottom: 1rem; }
   .cardgen-check { display: flex; align-items: center; gap: .55rem; background: rgba(255,255,255,.04); border: 1px solid rgba(189,155,63,.28); border-radius: 8px; padding: .5rem .7rem; cursor: pointer; font-size: .95rem; }
@@ -26,7 +18,6 @@ google_fonts: ["Cinzel:wght@500;700"]
   .cardgen-error { color: #f0a9a9; font-size: .9rem; margin-top: .7rem; }
   .cardgen-meta { font-size: .85rem; color: #6a6276; margin: .3rem 0 1rem; }
 
-  /* ---- cards ---- */
   .cardgen-output { display: block; }
   .bingo-card { border: 3px solid #241c30; border-radius: 10px; padding: 14px 14px 16px; margin: 0 auto 22px; max-width: 640px; background: #fff; }
   .bingo-card-head { text-align: center; border-bottom: 2px solid #8a6d1e; padding-bottom: 6px; margin-bottom: 10px; }
@@ -40,8 +31,10 @@ google_fonts: ["Cinzel:wght@500;700"]
   .cardgen-placeholder { color: #6a6276; font-style: italic; }
 
   @media print {
-    .cardgen-setup, .cardgen-meta, .breadcrumb, .sidebar, nav, .content-header, footer, .lesson-pill-group { display: none !important; }
-    body, .content, main, .page-content { margin: 0 !important; padding: 0 !important; background: #fff !important; }
+    body * { visibility: hidden !important; }
+    .cardgen-output, .cardgen-output * { visibility: visible !important; }
+    .cardgen-output { position: absolute; left: 0; top: 0; width: 100%; margin: 0; padding: 0; }
+    .cardgen-placeholder { display: none !important; }
     .bingo-card { break-inside: avoid; page-break-after: always; max-width: none; margin: 0 auto; border-width: 3px; }
     .bingo-card:last-child { page-break-after: auto; }
     .bingo-cell { font-size: 12px; }
@@ -49,16 +42,12 @@ google_fonts: ["Cinzel:wght@500;700"]
   }
 </style>
 
-<p>Make a printable set of 5&times;5 bingo cards. Tick the texts you&rsquo;re quizzing on and how many students you have &mdash; each card is a unique, randomised mix of answers (with a free centre square). Then hit <strong>Print / Save as PDF</strong> for your packet. The squares match the answers the wheel calls out.</p>
-
-<div class="lesson-pill-group">
-  <a class="lesson-pill" href="{{ site.baseurl }}/edgar-allan-poe-bingo/bingo">&larr; Back to the wheel</a>
-  <a class="lesson-pill" href="{{ site.baseurl }}/edgar-allan-poe-bingo/answer-key">Answer Key</a>
-</div>
+<h2 class="lesson-section-heading center">Make Bingo Cards</h2>
+<p class="lesson-prose" style="text-align:center;max-width:46rem;margin:0 auto 1rem;">Tick the texts you&rsquo;re quizzing on and how many students you have &mdash; each card is a unique, randomised 5&times;5 mix of answers (free centre square). Then hit <strong>Print / Save as PDF</strong> for your packet. The squares match the answers the wheel calls out.</p>
 
 <div class="cardgen">
   <div class="cardgen-setup">
-    <h2>Build Your Cards</h2>
+    <h3>Build Your Cards</h3>
     <p class="cardgen-hint">Only ticked sets go onto the cards. A 5&times;5 card needs 24 different answers (the centre is free), so tick enough texts to clear that.</p>
 
     <div class="cardgen-checklist">
@@ -121,6 +110,7 @@ google_fonts: ["Cinzel:wght@500;700"]
   }
 
   var root = document.querySelector('.cardgen');
+  if (!root) return;
   var checks = root.querySelectorAll('.cardgen-check-input');
   var countInput = root.querySelector('#cardgen-count');
   var genBtn = root.querySelector('.cardgen-generate');
@@ -138,7 +128,7 @@ google_fonts: ["Cinzel:wght@500;700"]
       labels.push(set.label);
       set.answers.forEach(function (a) {
         var key = a.trim().toLowerCase();
-        if (!seen[key]) { seen[key] = true; pool.push(a); }   // de-duplicate
+        if (!seen[key]) { seen[key] = true; pool.push(a); }
       });
     });
     return { pool: pool, labels: labels };
@@ -189,9 +179,7 @@ google_fonts: ["Cinzel:wght@500;700"]
     if (!n || n < 1) n = 1;
     if (n > 200) n = 200;
 
-    var subtitle = info.labels.length > 2
-      ? info.labels.length + ' texts'
-      : info.labels.join(' &middot; ');
+    var subtitle = info.labels.length > 2 ? info.labels.length + ' texts' : info.labels.join(' &middot; ');
 
     output.innerHTML = '';
     var frag = document.createDocumentFragment();

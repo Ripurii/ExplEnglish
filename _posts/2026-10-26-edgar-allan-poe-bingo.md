@@ -8,6 +8,8 @@ duration: 20-40 min
 date: 2026-10-26
 lesson_series: edgar-allan-poe-bingo
 series_home: true
+card_maker: true
+google_fonts: ["Cinzel:wght@500;700"]
 intro: "A review game for any Poe unit. Pick which stories and poems your class has actually read (plus a 'Life of Poe' biography set), then spin the wheel to call out bingo questions one at a time -- no repeats until the deck runs out."
 learning_goals:
   - Students can recall plot details and key events from Poe's short stories.
@@ -24,11 +26,9 @@ info:
   tools:
     - label: "Answer Key"
       url: /edgar-allan-poe-bingo/answer-key
-    - label: "Make Bingo Cards"
-      url: /edgar-allan-poe-bingo/cards
   duration_detail: "20-40 minutes, depending on class size and how many questions you call"
   printables:
     - label: "Answer Key (PDF)"
       url: /assets/lessons/edgar-allan-poe-bingo/answer-key.pdf
-  printables_note: "Need student cards? Use the Make Bingo Cards button above -- pick your texts and the number of students, then Save as PDF."
+  printables_note: "Student cards are made in the Make Bingo Cards section below -- pick your texts and the number of students, then Save as PDF."
 ---

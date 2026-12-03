@@ -265,6 +265,13 @@ layout: default
 {% include lesson-phases-info.html lesson_phases=page.lesson_phases info=page.info %}
 {% endif %}
 
+{% if page.card_maker %}
+<div class="section-divider">
+  <span class="section-divider-line"></span>
+</div>
+{% include poe-bingo-card-maker.html %}
+{% endif %}
+
 {% if page.exercises %}
 <div class="section-divider">
   <span class="section-divider-line"></span>
