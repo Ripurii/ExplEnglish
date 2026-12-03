@@ -1,0 +1,102 @@
+# Puzzle content for the Harry Potter escape room
+# (lessons/harry-potter-escape-room/escape.html, via _includes/hp-escape-room.html).
+#
+# Students are out of their dormitory after curfew and must sneak back without
+# being caught. Each stage is a short reading passage + a comprehension question
+# about Harry Potter and the Philosopher's Stone (Book 1). The answer is the
+# "password" that gets them past the obstacle. All passages are written in our
+# own words -- no copyrighted text.
+#
+# To match exactly what your class has covered, edit the stages below: change a
+# question, swap the passage, or add accepted spellings to "answers". The game
+# picks up any number of stages automatically.
+
+intro: >
+  It is long past curfew and you are a very long way from your dormitory.
+  The torches are low, the castle is asleep, and somewhere in the dark the
+  caretaker is prowling for students out of bed. Answer each challenge to
+  slip past the next obstacle and make it back to the Gryffindor common room
+  before you are caught. Ready? Then go -- quietly.
+
+# Shown (in order, then the last repeats) each time an answer is wrong.
+caught_messages:
+  - "Not quite -- a floorboard creaks. Try again, quietly."
+  - "Wrong! You hear footsteps somewhere in the dark. Think again."
+  - "A cat hisses nearby. That's not it -- hurry, try once more."
+
+stages:
+  - id: dungeon
+    location: "The Dungeon Corridor"
+    setup: >
+      You creep out of hiding. The first stretch runs past the cold dungeons,
+      where your least favourite class is taught.
+    passage: >
+      On the very first day of term, the Potions teacher silenced the whole
+      room with barely a whisper. He disliked Harry at once, firing hard
+      questions at him and taking points from Gryffindor when Harry could not
+      answer.
+    question: "Who is this Potions master?"
+    answers: ["snape", "professor snape", "severus snape", "severus"]
+    hint: "His first name is Severus, and he is Head of Slytherin house."
+    success: "You hold your breath past the dungeon door. He isn't there. Onward!"
+
+  - id: staircases
+    location: "The Moving Staircases"
+    setup: >
+      You climb onto one of the great staircases -- but they like to swing to
+      new places, and this one carries you to the forbidden third-floor corridor.
+    passage: >
+      Students had been warned never to enter the third-floor corridor on the
+      right-hand side. Behind a locked door, three enormous heads snarl above
+      six eyes: a giant dog, guarding a trapdoor in the floor.
+    question: "What is the three-headed dog called?"
+    answers: ["fluffy"]
+    hint: "Hagrid gave this fierce creature a very cute, cuddly name."
+    success: "You ease the door shut before it wakes. The trapdoor stays secret. Keep moving!"
+
+  - id: trophy-room
+    location: "The Trophy Room"
+    setup: >
+      You slip into the trophy room -- and remember the last time you were nearly
+      caught here, at midnight.
+    passage: >
+      A proud, pale-faced Slytherin boy once challenged Harry to a midnight duel
+      in this very room. He never meant to turn up: it was a trick to get Harry
+      caught out of bed after curfew.
+    question: "What is the surname of the boy who set the trap?"
+    answers: ["malfoy", "draco malfoy", "draco"]
+    hint: "His first name is Draco; his father is Lucius."
+    success: "No ambush this time. You tiptoe past the gleaming cups. Almost there!"
+
+  - id: filch-patrol
+    location: "The Grand Corridor"
+    setup: >
+      Footsteps echo ahead. A pair of lamp-like eyes glows in the dark -- the
+      caretaker's cat is on patrol.
+    passage: >
+      The caretaker has no magic of his own, but he knows every passage in the
+      castle and loves catching rule-breakers. His cat prowls the corridors and
+      fetches him the moment she spots a student out of bed.
+    question: "What is the name of the caretaker's cat?"
+    answers: ["mrs norris", "misses norris", "norris"]
+    hint: "Her owner is Argus Filch, and her name begins with 'Mrs'."
+    success: "You press into the shadows. She pads past without seeing you. The common room is close!"
+
+  - id: fat-lady
+    location: "The Fat Lady's Portrait"
+    setup: >
+      At last -- the portrait of the Fat Lady, guarding the entrance to the
+      Gryffindor common room. She will not open without the password.
+    passage: >
+      The Gryffindor common room hides behind a portrait of a woman in a pink
+      dress. She only swings open for students who give the correct password --
+      the Latin one the first-years were told to remember.
+    question: "What is the Gryffindor password? (two Latin words)"
+    answers: ["caput draconis"]
+    hint: "It is Latin for 'dragon's head'. Caput D..."
+    success: "'Correct,' the Fat Lady yawns, and the portrait swings open."
+
+outro: >
+  You scramble through the portrait hole and dash up to bed just as the castle
+  clock strikes. Safe -- not a single point lost from Gryffindor. You made it
+  back without being caught!

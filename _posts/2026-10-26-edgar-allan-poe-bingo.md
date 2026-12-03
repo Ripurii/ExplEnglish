@@ -30,5 +30,5 @@ info:
   printables:
     - label: "Answer Key (PDF)"
       url: /assets/lessons/edgar-allan-poe-bingo/answer-key.pdf
-  printables_note: "Student cards are made in the Make Bingo Cards section below -- pick your texts and the number of students, then Save as PDF."
+  printables_note: "Student cards are made in the Create Bingo Cards section below -- pick your texts and the number of students, then Save as PDF."
 ---
