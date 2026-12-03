@@ -14,7 +14,7 @@ stories:
     label: "The Tell-Tale Heart"
     questions:
       - "What physical feature of the old man disturbs the narrator so much that he decides to kill him?"
-      - "How does the narrator insist he is not insane, despite planning a murder?"
+      - "What does the narrator claim the disease has done to his senses, especially his hearing?"
       - "At what time of night does the narrator visit the old man's room before the murder?"
       - "How many nights does the narrator sneak into the old man's room before finally killing him?"
       - "What does the narrator do to the old man's body after the murder?"
@@ -28,10 +28,10 @@ stories:
       - "What object does the narrator use to let a single ray of light fall on the old man's eye each night?"
       - "How long does it take the narrator to get his whole head through the door each night?"
       - "What causes the old man to wake up on the eighth night?"
-      - "What single word does the old man cry out after waking?"
-      - "What does the narrator claim he understands about the groan the old man gives?"
+      - "What does the old man cry out when he wakes?"
+      - "What everyday object does the narrator compare the old man's beating heart to just before the murder?"
       - "What does the ray of light fall directly on when the narrator finally opens the lantern fully?"
-      - "In what room of the house does the narrator dismember the body?"
+      - "What does the narrator use to catch the blood so he leaves no stain?"
       - "What specific parts does the narrator cut the body into?"
 
   - id: cask-of-amontillado
@@ -154,6 +154,30 @@ stories:
       - "What happens to the painted figures on the walls as the walls heat up?"
       - "Who or what physically catches the narrator at the very last second to save him from the pit?"
 
+  - id: annabel-lee
+    label: "Annabel Lee"
+    questions:
+      - "What is the name of the young woman the speaker loves in the poem?"
+      - "Where do the speaker and Annabel Lee live, in the poem's repeated setting?"
+      - "How old were the speaker and Annabel Lee when their love began?"
+      - "Who, according to the speaker, grew envious of him and Annabel Lee?"
+      - "What came out of a cloud and chilled and killed Annabel Lee?"
+      - "Why does the speaker believe Annabel Lee died?"
+      - "Who came and took Annabel Lee away from the speaker after she died?"
+      - "Where did her kinsmen shut Annabel Lee away?"
+      - "What does the speaker say neither the angels above nor the demons below can ever do to their two souls?"
+      - "What does the moon give the speaker each night, keeping Annabel Lee present to him?"
+      - "What does the speaker say he sees whenever the stars rise?"
+      - "Where does the speaker lie down each night at the end of the poem?"
+      - "In the poem's closing lines the speaker calls Annabel Lee his life and his what?"
+      - "Who is widely believed to have inspired the figure of Annabel Lee?"
+      - "'Annabel Lee' is notable for being the last what that Poe completed?"
+      - "What literary device does Poe use in the line 'a love that was more than love' -- a deliberate exaggeration for effect?"
+      - "What device is at work when Poe repeats phrases like 'kingdom by the sea' and the name 'Annabel Lee' throughout the poem?"
+      - "What sound device appears in phrases like 'the sounding sea,' where neighbouring words share the same opening consonant?"
+      - "What literary device does Poe use when he gives the angels the human feeling of envy?"
+      - "What recurring image runs through the whole poem, tied to both the lovers' happiness and to Annabel Lee's death?"
+
 life:
   label: "The Life of Edgar Allan Poe"
   questions:
@@ -176,4 +200,4 @@ life:
     - "In what city did Poe die in 1849?"
     - "What is unusual or mysterious about the circumstances of Poe's death?"
     - "What strange tradition involving a mysterious visitor developed at Poe's grave for decades?"
-    - "Name one later writer or artist who was influenced by Poe's work."
+    - "What single word does the raven repeat as its refrain in Poe's most famous poem?"

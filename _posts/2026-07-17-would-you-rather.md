@@ -1,7 +1,8 @@
 ---
 layout: post
 title: "Would You Rather..."
-status: "ongoing"
+status: "finished"
+level: A2
 tags: [speaking]
 date: 2026-07-17
 lesson_series: would-you-rather
