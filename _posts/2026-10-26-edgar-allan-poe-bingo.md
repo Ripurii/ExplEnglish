@@ -21,9 +21,14 @@ lesson_phases:
       text: "Read each question aloud as it's revealed. Students mark their bingo cards; first to complete a row, column, or full card calls bingo."
 info:
   lesson_url: /edgar-allan-poe-bingo/bingo
+  tools:
+    - label: "Answer Key"
+      url: /edgar-allan-poe-bingo/answer-key
+    - label: "Make Bingo Cards"
+      url: /edgar-allan-poe-bingo/cards
   duration_detail: "20-40 minutes, depending on class size and how many questions you call"
   printables:
-    - label: "Bingo Cards (PDF)"
-      url: /assets/lessons/edgar-allan-poe-bingo/bingo-cards.pdf
-  printables_note: "Drop your bingo-cards.pdf into assets/lessons/edgar-allan-poe-bingo/ to activate this button."
+    - label: "Answer Key (PDF)"
+      url: /assets/lessons/edgar-allan-poe-bingo/answer-key.pdf
+  printables_note: "Need student cards? Use the Make Bingo Cards button above -- pick your texts and the number of students, then Save as PDF."
 ---

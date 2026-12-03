@@ -28,9 +28,12 @@
   {% if include.info %}
   <div class="lesson-col">
     <h2 class="lesson-section-heading">Info &amp; Printables</h2>
-    {% if include.info.lesson_url %}
+    {% if include.info.lesson_url or include.info.tools %}
     <div class="lesson-pill-group">
-      <a class="lesson-pill" href="{{ site.baseurl }}{{ include.info.lesson_url }}">Go to lesson</a>
+      {% if include.info.lesson_url %}<a class="lesson-pill" href="{{ site.baseurl }}{{ include.info.lesson_url }}">Go to lesson</a>{% endif %}
+      {% for tool in include.info.tools %}
+        <a class="lesson-pill" href="{% if tool.url contains '://' %}{{ tool.url }}{% else %}{{ site.baseurl }}{{ tool.url }}{% endif %}">{{ tool.label }}</a>
+      {% endfor %}
     </div>
     {% endif %}
     {% if include.info.duration_detail %}<p><strong>Lesson duration:</strong> {{ include.info.duration_detail }}</p>{% endif %}

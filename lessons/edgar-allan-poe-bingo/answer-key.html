@@ -1,0 +1,66 @@
+---
+layout: post
+title: "Edgar Allan Poe Bingo — Answer Key"
+lesson_series: edgar-allan-poe-bingo
+permalink: /edgar-allan-poe-bingo/answer-key
+google_fonts: ["Cinzel:wght@600;700"]
+---
+
+<style>
+  .poe-key { margin-top: 1rem; }
+  .poe-key-set { margin: 0 0 1.6rem; break-inside: avoid; }
+  .poe-key-set h2 {
+    font-family: "Cinzel", Georgia, serif; color: #241c30; font-size: 1.1rem;
+    border-bottom: 2px solid #8a6d1e; padding-bottom: .25rem; margin: 1.4rem 0 .5rem;
+  }
+  .poe-key-count {
+    font-family: inherit; font-size: .7rem; color: #fff; background: #5c1a2b;
+    border-radius: 999px; padding: .05rem .5rem; vertical-align: middle; margin-left: .4rem;
+  }
+  .poe-key-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .poe-key-table th {
+    text-align: left; font-size: .7rem; text-transform: uppercase; letter-spacing: .04em;
+    color: #7a7186; border-bottom: 1px solid #d9cfbe; padding: .3rem .5rem;
+  }
+  .poe-key-table td { vertical-align: top; padding: .32rem .5rem; border-bottom: 1px solid #ece3d2; }
+  .poe-key-table td.n, .poe-key-table th.n { width: 2rem; text-align: right; color: #a08; font-variant-numeric: tabular-nums; }
+  .poe-key-table td.q, .poe-key-table th.q { width: 58%; }
+  .poe-key-table td.a { font-weight: 700; color: #5c1a2b; }
+  .poe-key-table tbody tr:nth-child(even) td { background: rgba(244, 238, 221, .55); }
+</style>
+
+<p>The full question-and-answer key for the bingo wheel. The left column is what you call aloud; the right column is the matching answer that appears on a student's card. 160 questions across {{ site.data.poe_bingo.stories.size | plus: 1 }} sets.</p>
+
+<div class="lesson-pill-group">
+  <a class="lesson-pill" href="{{ site.baseurl }}/edgar-allan-poe-bingo/bingo">&larr; Back to the wheel</a>
+  <a class="lesson-pill" href="{{ site.baseurl }}/assets/lessons/edgar-allan-poe-bingo/answer-key.pdf" download>Printable PDF</a>
+</div>
+
+<div class="poe-key">
+  {% for story in site.data.poe_bingo.stories %}
+  {% assign aset = site.data.poe_bingo_answers.stories[forloop.index0] %}
+  <section class="poe-key-set">
+    <h2>{{ story.label }}<span class="poe-key-count">{{ story.questions.size }}</span></h2>
+    <table class="poe-key-table">
+      <thead><tr><th class="n">#</th><th class="q">Question (called aloud)</th><th class="a">Answer (card square)</th></tr></thead>
+      <tbody>
+      {% for q in story.questions %}
+        <tr><td class="n">{{ forloop.index }}</td><td class="q">{{ q }}</td><td class="a">{{ aset.answers[forloop.index0] }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+  {% endfor %}
+
+  <section class="poe-key-set">
+    <h2>{{ site.data.poe_bingo.life.label }}<span class="poe-key-count">{{ site.data.poe_bingo.life.questions.size }}</span></h2>
+    <table class="poe-key-table">
+      <thead><tr><th class="n">#</th><th class="q">Question (called aloud)</th><th class="a">Answer (card square)</th></tr></thead>
+      <tbody>
+      {% for q in site.data.poe_bingo.life.questions %}
+        <tr><td class="n">{{ forloop.index }}</td><td class="q">{{ q }}</td><td class="a">{{ site.data.poe_bingo_answers.life.answers[forloop.index0] }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </section>
+</div>
