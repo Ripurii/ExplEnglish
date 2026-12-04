@@ -29,6 +29,7 @@ matter, then update this file.
 - [ ] Our Planet — 8 episodes x 2 lessons scaffolded with placeholder lesson
       phases/info; Episode 1 has real exercises (Prior Knowledge, Video 1
       matching + multiple choice). Episodes 2-8 still need real content.
+      - [ ] Episode 1: add a "Should Netflix intervene?" debate activity.
 - [ ] Would You Rather — teacher page, lesson page, and the spinning wheel
       are done; prompt list in `_data/would_you_rather.yml` can keep growing
       whenever there are more prompts to add.

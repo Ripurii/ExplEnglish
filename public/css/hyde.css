@@ -1457,7 +1457,7 @@ a.lesson-episode-button-secondary:hover {
 .house-sorter {
   position: relative;
   margin: 0 0 1.5rem;
-  padding: 2.5rem 2rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem) clamp(1rem, 3.5vw, 2rem);
   border-radius: 1.25rem;
   text-align: center;
   color: #f2ecff;
@@ -1469,7 +1469,7 @@ a.lesson-episode-button-secondary:hover {
   margin: 0 0 1.25rem;
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1.7rem;
+  font-size: clamp(1.3rem, 5vw, 1.7rem);
   letter-spacing: .04em;
   color: #f2ecff;
   text-shadow: 0 0 12px rgba(211, 166, 37, .6);
@@ -1541,7 +1541,7 @@ a.lesson-episode-button-secondary:hover {
 
 .house-sorter-wheel-wrap {
   position: relative;
-  width: min(460px, 90vw);
+  width: min(460px, 100%);
   margin: 0 auto 1.5rem;
 }
 .house-sorter-wheel-svg {
@@ -1640,7 +1640,7 @@ a.lesson-episode-button-secondary:hover {
   margin: 0;
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1.9rem;
+  font-size: clamp(1.5rem, 6vw, 1.9rem);
   text-align: center;
   color: #fff;
 }
