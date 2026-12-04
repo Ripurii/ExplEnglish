@@ -51,7 +51,38 @@ layout: default
   {% endif %}
 </div>
 
-{% if page.videos %}
+{% if page.lesson_number and series_home.chapters %}
+{% assign prev_url = nil %}{% assign prev_label = nil %}
+{% assign next_url = nil %}{% assign next_label = nil %}
+{% assign nav_found = false %}
+{% assign nav_last_url = nil %}{% assign nav_last_label = nil %}
+{% for chapter in series_home.chapters %}
+  {% assign ch_short = chapter.label | split: ':' | first %}
+  {% for lesson in chapter.lessons %}
+    {% if lesson.url %}
+      {% if nav_found and next_url == nil %}
+        {% assign next_url = lesson.url %}
+        {% capture next_label %}{{ ch_short }} &middot; {{ lesson.label }}{% endcapture %}
+      {% endif %}
+      {% if lesson.url == page.url %}
+        {% assign nav_found = true %}
+        {% assign prev_url = nav_last_url %}
+        {% assign prev_label = nav_last_label %}
+      {% endif %}
+      {% assign nav_last_url = lesson.url %}
+      {% capture nav_last_label %}{{ ch_short }} &middot; {{ lesson.label }}{% endcapture %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{% if prev_url or next_url %}
+<nav class="lesson-prevnext">
+  {% if prev_url %}<a class="lesson-prevnext-link" href="{{ site.baseurl }}{{ prev_url }}"><span class="lesson-prevnext-dir">&larr; Previous lesson</span><span class="lesson-prevnext-label">{{ prev_label }}</span></a>{% else %}<span class="lesson-prevnext-spacer"></span>{% endif %}
+  {% if next_url %}<a class="lesson-prevnext-link lesson-prevnext-next" href="{{ site.baseurl }}{{ next_url }}"><span class="lesson-prevnext-dir">Next lesson &rarr;</span><span class="lesson-prevnext-label">{{ next_label }}</span></a>{% else %}<span class="lesson-prevnext-spacer"></span>{% endif %}
+</nav>
+{% endif %}
+{% endif %}
+
+{% if page.videos and page.videos.size > 1 %}
 <div class="lesson-video-jumpnav">
   {% for video in page.videos %}<a class="video-tag" href="#video-{{ video.number }}">Video {{ video.number }}</a>{% endfor %}
 </div>
@@ -101,7 +132,7 @@ layout: default
 {% for video in page.videos %}
 {% assign video_parity = forloop.index0 | modulo: 2 %}
 <div class="section-divider" id="video-{{ video.number }}">
-  <span class="section-divider-label">Video {{ video.number }}</span>
+  {% if page.videos.size > 1 %}<span class="section-divider-label">Video {{ video.number }}</span>{% endif %}
   <span class="section-divider-line"></span>
 </div>
 <div class="lesson-video-row{% if video_parity == 1 %} video-right{% endif %}">
