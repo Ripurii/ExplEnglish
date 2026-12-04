@@ -58,14 +58,20 @@
   .hp-escape {
     width: 100%; max-width: 62rem; margin: 1.25rem auto; border-radius: 16px; overflow: hidden;
     background:
-      linear-gradient(rgba(16,9,28,.74), rgba(9,5,18,.88)),
+      linear-gradient(rgba(10,6,20,.5), rgba(8,4,16,.62)),
       url('{{ site.baseurl }}/assets/lessons/harry-potter-escape-room/bg-galaxy.png') center/cover no-repeat;
     border: 1px solid #5a4a7e; color: #e9e0cf;
     box-shadow: 0 18px 50px rgba(0,0,0,.4);
     font-family: Georgia, "Times New Roman", serif;
+    padding: clamp(.7rem, 2.6vw, 1.4rem);
   }
   .hp-escape [hidden] { display: none !important; }
-  .hp-escape-screen { padding: 1.8rem 1.6rem 2rem; text-align: center; }
+  .hp-escape-screen {
+    padding: clamp(1.4rem, 4vw, 2rem) clamp(1.1rem, 4vw, 1.8rem) clamp(1.7rem, 4vw, 2.2rem);
+    text-align: center; border-radius: 13px; border: 1px solid #6a5a95;
+    background: linear-gradient(rgba(36,19,68,.9), rgba(21,12,47,.94));
+    box-shadow: inset 0 0 44px rgba(8,3,22,.55);
+  }
   .hp-escape-crest { font-size: 2.2rem; line-height: 1; margin-bottom: .3rem; filter: drop-shadow(0 0 10px rgba(214,178,92,.5)); }
   .hp-escape-title { font-family: "Cinzel", Georgia, serif; font-weight: 700; font-size: 1.6rem; color: #e7c667; margin: 0 0 .7rem; letter-spacing: 1px; }
   .hp-escape-lede, .hp-escape-outro { font-size: 1rem; line-height: 1.6; color: #d8cdbb; max-width: 48ch; margin: 0 auto 1.3rem; }
@@ -101,7 +107,7 @@
   .hp-escape-form { display: flex; gap: .5rem; flex-wrap: wrap; }
   .hp-escape-input {
     flex: 1 1 240px; font-size: 1rem; padding: .6rem .8rem; border-radius: 9px;
-    border: 1px solid #6a5a85; background: #1a1428; color: #f3eeda; font-family: Georgia, serif;
+    border: 1px solid #6a5a85; background: #241642; color: #f3eeda; font-family: Georgia, serif;
   }
   .hp-escape-input:focus { outline: none; border-color: #c9a24a; box-shadow: 0 0 0 2px rgba(201,162,74,.25); }
   .hp-escape-input.shake { animation: hp-shake .4s; border-color: #d9736f; }
@@ -121,52 +127,35 @@
   .hp-cup-award { background: rgba(201,162,74,.12); border: 1px solid #c9a24a; border-radius: 12px; padding: .9rem 1rem 1.1rem; margin: 0 auto 1.5rem; max-width: 30rem; }
   .hp-cup-award-text { font-family: "Cinzel", Georgia, serif; color: #f3e6c8; font-size: 1.05rem; margin: 0 0 .8rem; }
   .hp-cup-award-btns { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center; }
-  .hp-cup-award-btn { font-family: "Cinzel", Georgia, serif; font-weight: 700; font-size: .85rem; letter-spacing: .03em; color: #f6efe0; border: 2px solid var(--gem); background: color-mix(in srgb, var(--gem) 32%, #1a1428); border-radius: 9px; padding: .5rem .9rem; cursor: pointer; transition: transform .08s ease; }
+  .hp-cup-award-btn { font-family: "Cinzel", Georgia, serif; font-weight: 700; font-size: .85rem; letter-spacing: .03em; color: #f6efe0; border: 2px solid var(--gem); background: color-mix(in srgb, var(--gem) 32%, #241642); border-radius: 9px; padding: .5rem .9rem; cursor: pointer; transition: transform .08s ease; }
   .hp-cup-award-btn:hover { transform: translateY(-2px); }
 
-  .hp-cup-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.4rem, 2vw, 1rem); align-items: end; margin: 0 auto 1.2rem; max-width: 36rem; }
+  .hp-cup-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.3rem, 1.5vw, .8rem); align-items: end; margin: 0 auto 1.2rem; max-width: 42rem; }
   .hg { display: flex; flex-direction: column; align-items: center; }
 
-  .hg-bulb {
-    width: clamp(42px, 11vw, 60px); height: 26px; position: relative; margin: 0 auto; overflow: hidden;
-    clip-path: polygon(0 0, 100% 0, 60% 100%, 40% 100%);
-    background: linear-gradient(90deg, rgba(255,255,255,.2), rgba(255,255,255,.05) 40%, rgba(0,0,0,.12));
-  }
-  .hg-reserve { position: absolute; left: 0; right: 0; bottom: 0; height: 62%;
-    background: linear-gradient(var(--gem-lt), var(--gem) 65%, var(--gem-dk)); }
-  .hg.pouring .hg-reserve { animation: hg-drain 1.3s ease forwards; }
-  @keyframes hg-drain { 0% { height: 62%; } 60% { height: 8%; } 100% { height: 62%; } }
-  .hg-neck { width: 8px; height: 10px; background: linear-gradient(90deg, #8a6c2e, #c9a24a, #8a6c2e); }
-  .hg-tube {
-    position: relative; width: clamp(30px, 8vw, 46px);
-    height: clamp(120px, 28vw, 196px);
-    border-radius: 8px 8px 11px 11px / 10px 10px 16px 16px;
-    background: linear-gradient(90deg, rgba(255,255,255,.14), rgba(255,255,255,.02) 30%, rgba(0,0,0,.18));
-    border: 2px solid #b8923f; overflow: hidden;
-    box-shadow: inset 0 2px 8px rgba(0,0,0,.4); transition: box-shadow .3s ease;
-  }
+  .hg-vessel { position: relative; width: 100%;
+    filter: drop-shadow(0 0 calc(var(--glow, 0) * 12px) var(--gem)) drop-shadow(0 6px 10px rgba(0,0,0,.45));
+    transition: filter 1s ease; }
+  .hg-img { width: 100%; height: auto; display: block; }
+  .hg-glass { position: absolute; overflow: hidden; pointer-events: none; border-radius: 42% / 5%; }
   .hg-fill {
     position: absolute; left: 0; right: 0; bottom: 0; height: 0;
-    background-color: var(--gem);
-    background-image:
-      radial-gradient(circle at 25% 20%, rgba(255,255,255,.4) 0 1.5px, transparent 2.5px),
-      radial-gradient(circle at 70% 45%, rgba(255,255,255,.25) 0 1px, transparent 2px),
-      radial-gradient(circle at 45% 75%, rgba(255,255,255,.22) 0 1.5px, transparent 2.5px),
-      radial-gradient(circle at 85% 80%, rgba(0,0,0,.18) 0 2px, transparent 3px),
-      linear-gradient(var(--gem-lt), var(--gem) 40%, var(--gem-dk));
-    background-size: 13px 13px, 17px 17px, 15px 15px, 19px 19px, 100% 100%;
-    transition: height 1.3s cubic-bezier(.33,.02,.3,1);
+    background: linear-gradient(to top, var(--gem-dk), var(--gem) 55%, var(--gem-lt));
+    opacity: calc(.84 + var(--glow, 0) * .13);
+    box-shadow: 0 0 calc(6px + var(--glow, 0) * 24px) calc(1px + var(--glow, 0) * 7px) var(--gem),
+                inset 0 4px 11px rgba(255,255,255,.28);
+    transition: height 1.4s cubic-bezier(.3,.03,.3,1), box-shadow 1s ease, opacity 1s ease;
+    animation: hg-breathe 2.8s ease-in-out infinite;
   }
-  .hg-surface { position: absolute; left: 0; right: 0; top: -3px; height: 6px; border-radius: 50%; background: var(--gem-lt); opacity: .85; }
-  .hg-glass { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, rgba(255,255,255,.28) 0 3px, transparent 7px, transparent 70%, rgba(255,255,255,.12) 100%); border-radius: inherit; }
-  .hg-stream { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 6px; height: 100%; opacity: 0;
-    border-radius: 3px; filter: drop-shadow(0 0 4px var(--gem));
-    background: repeating-linear-gradient(to bottom, var(--gem-lt) 0 2px, var(--gem) 2px 4px, var(--gem-dk) 4px 7px); }
-  .hg.pouring .hg-stream { opacity: .95; animation: hg-fall .3s linear infinite; }
-  .hg.pouring .hg-tube { box-shadow: inset 0 2px 8px rgba(0,0,0,.4), 0 0 22px var(--gem); }
-  @keyframes hg-fall { from { background-position: 0 0; } to { background-position: 0 14px; } }
-
-  .hg-base { width: clamp(40px, 11vw, 60px); height: 7px; background: linear-gradient(#c9a24a, #7a5e26); border-radius: 3px; margin-top: -1px; }
+  @keyframes hg-breathe { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(calc(1 + var(--glow, 0) * .16)); } }
+  .hg-surface { position: absolute; top: -3px; left: -7%; right: -7%; height: 7px; border-radius: 50%; background: var(--gem-lt); filter: blur(2px); opacity: calc(.5 + var(--glow, 0) * .45); }
+  .hg-stream { display: none; }
+  .hg.pouring .hg-vessel { animation: hg-charge 1.6s ease; }
+  @keyframes hg-charge {
+    0%   { filter: drop-shadow(0 0 calc(var(--glow, 0) * 12px) var(--gem)) drop-shadow(0 6px 10px rgba(0,0,0,.45)); }
+    40%  { filter: drop-shadow(0 0 26px var(--gem)) drop-shadow(0 6px 10px rgba(0,0,0,.45)); }
+    100% { filter: drop-shadow(0 0 calc(var(--glow, 0) * 12px) var(--gem)) drop-shadow(0 6px 10px rgba(0,0,0,.45)); }
+  }
   .hg-label { font-family: "Cinzel", Georgia, serif; font-size: clamp(.6rem, 2vw, .78rem); color: #d8cdbb; margin-top: .5rem; letter-spacing: .02em; }
   .hg-input {
     width: 3.6rem; text-align: center; font-family: "Cinzel", Georgia, serif; font-weight: 700;
@@ -175,7 +164,7 @@
   }
   .hg-input::-webkit-outer-spin-button, .hg-input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
   .hg-input:hover { border-color: rgba(201,162,74,.4); }
-  .hg-input:focus { outline: none; border-color: #c9a24a; background: #1a1428; }
+  .hg-input:focus { outline: none; border-color: #c9a24a; background: #241642; }
 
   .hp-cup-note { font-size: .82rem; color: #8a7fa0; margin: 0 auto 1rem; max-width: 34rem; }
   .hp-cup-actions { display: flex; gap: 1.2rem; justify-content: center; flex-wrap: wrap; }
@@ -189,11 +178,25 @@
   var CAUGHT = DATA.caught_messages || ["Not quite -- try again."];
 
   var HOUSES = [
-    { id: "gryffindor", label: "Gryffindor", lt: "#f2616f", mid: "#c81e33", dk: "#7c1020" },
-    { id: "ravenclaw",  label: "Ravenclaw",  lt: "#5a86d8", mid: "#2d5fb0", dk: "#17315f" },
-    { id: "hufflepuff", label: "Hufflepuff", lt: "#f6d35b", mid: "#e0b530", dk: "#9c7a12" },
-    { id: "slytherin",  label: "Slytherin",  lt: "#3fae6e", mid: "#1f8f4e", dk: "#0f4a28" }
+    { id: "gryffindor", label: "Gryffindor", lt: "#f2616f", mid: "#c81e33", dk: "#7c1020", glass: { l: 24.52, t: 15.54, w: 50.48, h: 36.18 } },
+    { id: "ravenclaw",  label: "Ravenclaw",  lt: "#5a86d8", mid: "#2d5fb0", dk: "#17315f", glass: { l: 27.4,  t: 15.41, w: 44.71, h: 36.31 } },
+    { id: "hufflepuff", label: "Hufflepuff", lt: "#f6d35b", mid: "#e0b530", dk: "#9c7a12", glass: { l: 35.1,  t: 15.41, w: 37.5,  h: 36.31 } },
+    { id: "slytherin",  label: "Slytherin",  lt: "#3fae6e", mid: "#1f8f4e", dk: "#0f4a28", glass: { l: 27.4,  t: 15.41, w: 43.75, h: 36.31 } }
   ];
+
+  var IMG_BASE = "{{ site.baseurl }}/assets/lessons/harry-potter-escape-room/";
+  function hourglassHTML(h) {
+    var g = h.glass;
+    return (
+      '<div class="hg-vessel">' +
+        '<img class="hg-img" src="' + IMG_BASE + 'hg-' + h.id + '.png" alt="' + h.label + ' hourglass" loading="lazy">' +
+        '<div class="hg-glass" style="left:' + g.l + '%;top:' + g.t + '%;width:' + g.w + '%;height:' + g.h + '%">' +
+          '<div class="hg-stream"></div>' +
+          '<div class="hg-fill"><span class="hg-surface"></span></div>' +
+        '</div>' +
+      '</div>'
+    );
+  }
   var STORE_KEY = "explenglish_house_cup_v1";
 
   var root = document.querySelector(".hp-escape");
@@ -306,6 +309,11 @@
     HOUSES.forEach(function (h) { if (points[h.id] > mx) mx = points[h.id]; });
     return mx <= 0 ? 10 : mx * 1.15;
   }
+  function pour(el) {
+    el.classList.add("pouring");
+    clearTimeout(el._pourT);
+    el._pourT = setTimeout(function () { el.classList.remove("pouring"); }, 1600);
+  }
   function buildCup() {
     cupGrid.innerHTML = "";
     cells = {};
@@ -317,10 +325,7 @@
       hg.style.setProperty("--gem-lt", h.lt);
       hg.style.setProperty("--gem-dk", h.dk);
       hg.innerHTML =
-        '<div class="hg-bulb"><span class="hg-reserve"></span></div>' +
-        '<div class="hg-neck"></div>' +
-        '<div class="hg-tube"><div class="hg-stream"></div><div class="hg-fill"><span class="hg-surface"></span></div><div class="hg-glass"></div></div>' +
-        '<div class="hg-base"></div>' +
+        hourglassHTML(h) +
         '<div class="hg-label">' + h.label + '</div>' +
         '<input class="hg-input" type="number" min="0" inputmode="numeric" aria-label="' + h.label + ' points">';
       cupGrid.appendChild(hg);
@@ -331,6 +336,7 @@
         inp.value = points[h.id];
         savePoints(points);
         renderCup();
+        pour(cells[h.id].el);
       });
       cells[h.id] = { el: hg, fill: hg.querySelector(".hg-fill"), input: inp };
     });
@@ -339,8 +345,10 @@
     var max = computeMax();
     HOUSES.forEach(function (h) {
       var frac = Math.min(1, points[h.id] / max);
-      cells[h.id].fill.style.height = (frac * 100) + "%";
-      if (document.activeElement !== cells[h.id].input) cells[h.id].input.value = points[h.id];
+      var cell = cells[h.id];
+      cell.fill.style.height = (frac * 100) + "%";
+      cell.el.style.setProperty("--glow", frac.toFixed(3));
+      if (document.activeElement !== cell.input) cell.input.value = points[h.id];
     });
   }
   function animateCount(inp, from, to, dur) {
@@ -359,10 +367,9 @@
     points[houseId] = from + pending;
     savePoints(points);
     var cell = cells[houseId];
-    cell.el.classList.add("pouring");
     renderCup();
-    animateCount(cell.input, from, points[houseId], 1300);
-    setTimeout(function () { cell.el.classList.remove("pouring"); }, 1400);
+    pour(cell.el);
+    animateCount(cell.input, from, points[houseId], 1400);
     var hLabel = HOUSES.filter(function (h) { return h.id === houseId; })[0].label;
     var added = pending; pending = 0;
     awardText.textContent = added + " HousePoint" + (added === 1 ? "" : "s") + " added to " + hLabel + "!";
@@ -388,8 +395,13 @@
       awardBox.hidden = true;
     }
     show(cupScreen);
-    // let the browser paint 0-height fills, then animate up to current
-    requestAnimationFrame(function () { requestAnimationFrame(renderCup); });
+    // let the browser paint 0-height fills, then animate up to current with a pour
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        renderCup();
+        HOUSES.forEach(function (h) { pour(cells[h.id].el); });
+      });
+    });
   }
 
   /* ---------- Wiring ---------- */
