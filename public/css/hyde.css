@@ -905,6 +905,21 @@ a.video-tag:hover {
   font-size: .85rem;
   color: var(--color-text);
 }
+.lesson-subquestion {
+  margin-bottom: 1.1rem;
+}
+.lesson-subquestion:last-child {
+  margin-bottom: 0;
+}
+.lesson-subquestion-text {
+  margin: 0 0 .45rem;
+  font-size: .9rem;
+  color: var(--color-text);
+}
+.lesson-subquestion-index {
+  font-weight: 700;
+  margin-right: .25rem;
+}
 
 .lesson-answer-block {
   margin-bottom: 1.25rem;

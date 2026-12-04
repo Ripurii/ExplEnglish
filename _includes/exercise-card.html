@@ -151,9 +151,19 @@
   <p class="lesson-check-result"></p>
 
   {% else %}
+  {% if ex.questions %}
+  {% for q in ex.questions %}
+  <div class="lesson-subquestion">
+    <p class="lesson-subquestion-text"><span class="lesson-subquestion-index">{{ forloop.index }}.</span> {{ q.text | default: q }}</p>
+    <textarea class="lesson-answer-textarea{% if q.word_target %} lesson-answer-textarea-counted{% endif %}" data-answer-label="Exercise {{ ex.number }}.{{ forloop.index }}" placeholder="Write your answer..."></textarea>
+    {% if q.word_target %}<p class="lesson-word-counter" data-target="{{ q.word_target }}">0 / {{ q.word_target }} words</p>{% endif %}
+  </div>
+  {% endfor %}
+  {% else %}
   <textarea class="lesson-answer-textarea{% if ex.word_target %} lesson-answer-textarea-counted{% endif %}" data-answer-label="{{ ex.label | default: ex.title | default: 'Video ' | append: include.video_number | append: ' exercise' }}" placeholder="Write your answer..."></textarea>
   {% if ex.word_target %}
   <p class="lesson-word-counter" data-target="{{ ex.word_target }}">0 / {{ ex.word_target }} words</p>
+  {% endif %}
   {% endif %}
 
   {% endcase %}
