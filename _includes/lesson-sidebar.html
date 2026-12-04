@@ -53,13 +53,24 @@
 
       {% elsif series_home.episodes %}
       <div class="sidebar-submenu">
-        {% for item in series_home.episodes %}
-        {% if item.url %}
-        <a class="sidebar-nav-item{% if page.url == item.url %} active{% endif %}" href="{{ site.baseurl }}{{ item.url }}">{{ item.label }}</a>
+        {% if series_home.reveal_progress %}
+          {% comment %} Escape-room reveal: show the teacher page + every puzzle up to the current one, but never the next (unsolved) puzzle. The teacher / series-home page sees them all. {% endcomment %}
+          {% if page.series_home %}{% assign reveal = 9999 %}{% else %}{% assign reveal = page.puzzle_number | default: 0 %}{% endif %}
+          {% for item in series_home.episodes %}
+          {% assign n = item.number | default: forloop.index %}
+          {% if n <= reveal %}
+          <a class="sidebar-nav-item{% if page.url == item.url %} active{% endif %}" href="{{ site.baseurl }}{{ item.url }}">{{ item.label }}</a>
+          {% endif %}
+          {% endfor %}
         {% else %}
-        <span class="sidebar-nav-item sidebar-nav-item-disabled">{{ item.label }}</span>
+          {% for item in series_home.episodes %}
+          {% if item.url %}
+          <a class="sidebar-nav-item{% if page.url == item.url %} active{% endif %}" href="{{ site.baseurl }}{{ item.url }}">{{ item.label }}</a>
+          {% else %}
+          <span class="sidebar-nav-item sidebar-nav-item-disabled">{{ item.label }}</span>
+          {% endif %}
+          {% endfor %}
         {% endif %}
-        {% endfor %}
       </div>
       {% endif %}
     </nav>

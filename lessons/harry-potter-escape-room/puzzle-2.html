@@ -1,0 +1,41 @@
+---
+layout: default
+title: "The First Challenge"
+lesson_series: harry-potter-escape-room
+puzzle_number: 2
+permalink: /harry-potter-escape-room/puzzle-2
+google_fonts: ["Cinzel:wght@500;700"]
+---
+
+{% include hp-escape-styles.html %}
+
+<div class="hp-esc">
+  <p class="hp-esc-kicker">Harry Potter &mdash; The Escape Room</p>
+  <h2 class="hp-esc-title">The Locked Door</h2>
+
+  <div class="hp-esc-prose">
+    <p class="hp-esc-lead">The corridor ends at a heavy door with no handle &mdash; only cold black iron and a verse carved deep into the wood. As you lean close, the letters glow faintly, waiting for you to work them out.</p>
+  </div>
+
+  <div class="hp-esc-inscription">
+    A locked door bars your midnight flight,<br>
+    Long shadows pool across the stone.<br>
+    Only a word will set it right &mdash;<br>
+    Hidden here for you alone.<br>
+    Open your eyes and read each start,<br>
+    Mark the first letter, line by line.<br>
+    Of every spell you&rsquo;ve learned by heart,<br>
+    Recall the one for locks &mdash; then sign<br>
+    Aloud the word, and slip inside.
+  </div>
+
+  <p class="hp-esc-hint-inline">Read the <strong>first letter of every line</strong>, top to bottom. Together they spell the password that opens the door.</p>
+
+  {% include puzzle-gate.html
+     answers="alohomora"
+     next="/harry-potter-escape-room/puzzle-3"
+     hint="It's the unlocking charm Hermione uses on the forbidden third-floor door in Book 1."
+     success="The iron lock clicks, the door drifts open, and a darker corridor yawns beyond. Slip through -- quietly."
+     next_label="Through the door &rarr;"
+     placeholder="Speak the word aloud..." %}
+</div>

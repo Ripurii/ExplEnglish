@@ -1,0 +1,39 @@
+---
+layout: default
+title: "The Setting"
+lesson_series: harry-potter-escape-room
+puzzle_number: 1
+permalink: /harry-potter-escape-room/puzzle-1
+google_fonts: ["Cinzel:wght@500;700"]
+---
+
+{% include hp-escape-styles.html %}
+
+<div class="hp-esc">
+  <p class="hp-esc-kicker">Harry Potter &mdash; The Escape Room</p>
+  <h2 class="hp-esc-title">After Curfew</h2>
+
+  <div class="hp-esc-prose">
+    <p class="hp-esc-lead">The feast ended hours ago. The last candles in the Great Hall have burned down to pools of wax, the staircases have stopped moving for the night, and every sensible student is fast asleep in a warm four-poster bed.</p>
+    <p class="hp-esc-beat">You are not.</p>
+    <p>Somewhere between the library, a dare, and a shortcut that turned out to be nothing of the sort, you lost track of time. Now the castle is black and silent around you, and you are a very, very long way from your dormitory.</p>
+    <p class="hp-esc-beat">And you are not alone.</p>
+    <p>Down in the entrance hall a lantern swings, throwing long shadows up the walls. <strong>Filch is on patrol</strong>, and his cat slinks ahead of him, her lamp-like eyes sweeping every corner for someone exactly like you. If a student is caught out of bed after curfew, their House loses points &mdash; and you can forget sleep altogether. There will be detentions, cold corridors, and cauldrons to scrub until the holidays.</p>
+    <p>There is only one way out of this mess: slip through the dark, one corridor at a time, and reach the safety of the common room before anyone catches you. But the way is locked, guarded, and riddled with puzzles &mdash; and only someone who truly knows this castle, and the story of the year behind them, will make it home.</p>
+    <p class="hp-esc-charge">Take a breath. Pull your cloak tight.<br>Your escape begins now.</p>
+  </div>
+
+  <div class="hp-esc-tutorial">
+    <p class="hp-esc-tut-label">How this works</p>
+    <p>Every locked door ahead opens the same way: read the clue, type the answer, and press <strong>Try</strong>. Get it right and the path appears. Here is a practice run to show you how &mdash; an easy one.</p>
+    <p class="hp-esc-clue">What is the name of the castle where this whole story takes place?</p>
+  </div>
+
+  {% include puzzle-gate.html
+     answers="hogwarts"
+     next="/harry-potter-escape-room/puzzle-2"
+     hint="It's the school of witchcraft and wizardry -- seven floors of moving staircases."
+     success="Perfect -- that's all there is to it. Every locked door ahead opens just like that. Now... slip into the shadows."
+     next_label="Slip into the shadows &rarr;"
+     placeholder="Type your answer..." %}
+</div>

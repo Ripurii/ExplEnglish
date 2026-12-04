@@ -1,0 +1,57 @@
+<div class="hp-esc-gate" data-answers="{{ include.answers }}" data-next="{{ site.baseurl }}{{ include.next }}" data-success="{{ include.success }}">
+  <form class="hp-esc-gate-form" autocomplete="off">
+    <input type="text" class="hp-esc-gate-input" placeholder="{{ include.placeholder | default: 'Speak the password...' }}" aria-label="Password">
+    <button type="submit" class="hp-esc-btn hp-esc-gate-try">Try</button>
+  </form>
+  {% if include.hint %}
+  <button type="button" class="hp-esc-gate-hintbtn">Need a hint?</button>
+  <p class="hp-esc-gate-hint" hidden>{{ include.hint }}</p>
+  {% endif %}
+  <p class="hp-esc-gate-feedback" hidden></p>
+  <a class="hp-esc-btn hp-esc-gate-next" hidden>{{ include.next_label | default: "Through the door &rarr;" }}</a>
+</div>
+<script>
+(function () {
+  var gate = document.currentScript.previousElementSibling;
+  if (!gate || !gate.classList.contains("hp-esc-gate")) return;
+
+  function norm(s) { return String(s).toLowerCase().replace(/[.,!?'"`\-]/g, "").replace(/\s+/g, "").trim(); }
+
+  var answers = (gate.getAttribute("data-answers") || "").split("|").map(norm).filter(Boolean);
+  var next = gate.getAttribute("data-next");
+  var success = gate.getAttribute("data-success") || "The lock clicks open.";
+  var form = gate.querySelector(".hp-esc-gate-form");
+  var input = gate.querySelector(".hp-esc-gate-input");
+  var feedback = gate.querySelector(".hp-esc-gate-feedback");
+  var nextLink = gate.querySelector(".hp-esc-gate-next");
+  var hintBtn = gate.querySelector(".hp-esc-gate-hintbtn");
+  var hint = gate.querySelector(".hp-esc-gate-hint");
+  var wrongs = [
+    "The door stays shut. That isn't the word.",
+    "Nothing happens -- look again, and check every letter.",
+    "Still locked. Try once more, quietly."
+  ];
+  var tries = 0;
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var guess = norm(input.value);
+    if (!guess) return;
+    if (answers.indexOf(guess) > -1) {
+      form.hidden = true;
+      if (hintBtn) hintBtn.hidden = true;
+      if (hint) hint.hidden = true;
+      feedback.hidden = false; feedback.className = "hp-esc-gate-feedback ok";
+      feedback.textContent = success;
+      nextLink.href = next; nextLink.hidden = false; nextLink.focus();
+    } else {
+      feedback.hidden = false; feedback.className = "hp-esc-gate-feedback bad";
+      feedback.textContent = wrongs[Math.min(tries, wrongs.length - 1)];
+      tries++;
+      input.classList.remove("shake"); void input.offsetWidth; input.classList.add("shake"); input.select();
+    }
+  });
+
+  if (hintBtn) hintBtn.addEventListener("click", function () { hint.hidden = false; hintBtn.hidden = true; });
+})();
+</script>
