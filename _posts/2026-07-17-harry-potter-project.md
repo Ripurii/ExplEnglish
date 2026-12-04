@@ -23,14 +23,26 @@ chapters:
       - label: "Lesson 2"
         url: /harry-potter-project/chapter-1/lesson-2
   - label: "Chapter 2: The Vanishing Glass"
+    teacher_page_url: /harry-potter-project/chapter-2
     lessons:
       - label: "Lesson 1"
+        url: /harry-potter-project/chapter-2/lesson-1
+      - label: "Lesson 2"
+        url: /harry-potter-project/chapter-2/lesson-2
   - label: "Chapter 3: The Letters from No One"
+    teacher_page_url: /harry-potter-project/chapter-3
     lessons:
       - label: "Lesson 1"
+        url: /harry-potter-project/chapter-3/lesson-1
+      - label: "Lesson 2"
+        url: /harry-potter-project/chapter-3/lesson-2
   - label: "Chapter 4: The Keeper of the Keys"
+    teacher_page_url: /harry-potter-project/chapter-4
     lessons:
       - label: "Lesson 1"
+        url: /harry-potter-project/chapter-4/lesson-1
+      - label: "Lesson 2"
+        url: /harry-potter-project/chapter-4/lesson-2
   - label: "Chapter 5: Diagon Alley"
     lessons:
       - label: "Lesson 1"
