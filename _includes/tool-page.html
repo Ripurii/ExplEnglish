@@ -1,5 +1,8 @@
 {% comment %} Opt-in simple tool layout: full-width poster, then Lesson Goals | Info & Printables. {% endcomment %}
 {% if page.poster %}
+<div class="section-divider">
+  <span class="section-divider-line"></span>
+</div>
 <div class="lesson-poster">
   <img src="{{ site.baseurl }}{{ page.poster }}" alt="{{ page.poster_alt | default: page.title }}">
 </div>
