@@ -1,0 +1,19 @@
+<div class="fact-subjects">
+  {% for subject in include.subjects %}
+  <div class="fact-subject">
+    <h3 class="fact-subject-title">{{ subject.label }}</h3>
+    {% if subject.texts %}
+    <ul class="fact-text-list">
+      {% for text in subject.texts %}
+      <li class="fact-text-item">
+        <p class="fact-text-title">{{ text.title }}{% if text.level %} <span class="fact-text-level">{{ text.level }}</span>{% endif %}</p>
+        {% if text.url %}<a class="lesson-pill fact-text-link" href="{{ site.baseurl }}{{ text.url }}">Go to lesson</a>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p class="fact-subject-soon">Coming soon</p>
+    {% endif %}
+  </div>
+  {% endfor %}
+</div>

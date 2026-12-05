@@ -73,6 +73,14 @@ layout: default
 
 {% if page.tool_page %}{% include tool-page.html %}{% endif %}
 
+{% if page.subject_columns %}
+<div class="section-divider">
+  <span class="section-divider-label">Subjects</span>
+  <span class="section-divider-line"></span>
+</div>
+{% include subject-columns.html subjects=page.subject_columns %}
+{% endif %}
+
 {% if page.lesson_number and series_home.chapters %}
 {% assign prev_url = nil %}{% assign prev_label = nil %}
 {% assign next_url = nil %}{% assign next_label = nil %}
