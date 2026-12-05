@@ -37,7 +37,19 @@
     </div>
     {% endif %}
     {% if include.info.duration_detail %}<p><strong>Lesson duration:</strong> {{ include.info.duration_detail }}</p>{% endif %}
-    {% if include.info.printables %}
+    {% if include.info.printable_groups %}
+    <p class="lesson-goals-label">Printables:</p>
+    {% if include.info.printables_note %}<p class="lesson-printables-note">{{ include.info.printables_note }}</p>{% endif %}
+    {% for group in include.info.printable_groups %}
+    <p class="lesson-printables-subheading">{{ group.label }}</p>
+    <div class="lesson-pill-group">
+      {% for item in group.items %}
+        {% if item.url %}<a class="lesson-pill" href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ site.baseurl }}{{ item.url }}{% endif %}" download>{{ item.label }}</a>
+        {% else %}<span class="lesson-pill lesson-pill-placeholder">{{ item.label }}</span>{% endif %}
+      {% endfor %}
+    </div>
+    {% endfor %}
+    {% elsif include.info.printables %}
     <p class="lesson-goals-label">Printables:</p>
     {% if include.info.printables_note %}<p class="lesson-printables-note">{{ include.info.printables_note }}</p>{% endif %}
     <div class="lesson-pill-group">
