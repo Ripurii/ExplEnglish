@@ -11,7 +11,7 @@ Create a file in `_posts/` named `YYYY-MM-DD-your-slug.md` (the date can be toda
 layout: post
 title: "Adjective Order Practice"
 level: A2                     # A1, A2, B1, B2, C1, or C2 — required for the filter pills
-tags: [grammar]                # see "Tags" below — controls badge color + which page(s) it appears on
+tags: [grammar]                # see "Tags" below — controls badge colour + which page(s) it appears on
 duration: 20 min
 date: 2026-08-01
 ---
@@ -24,7 +24,7 @@ That's the minimum. It'll immediately show up on `/library` (alphabetical) and o
 
 ### Tags
 
-Each tag both colors the badge and decides which page(s) the lesson appears on. Use one of these exact values: `reading`, `listening`, `speaking`, `writing`, `vocabulary`, `grammar`, `literature`, `novels`, `short-stories`, `poetry`, `literary-devices`, `author-studies`, `themed-series`, `book-series`, `culture`, `cross-curricular`, `tools`, `digital-tools`, `games`. A lesson can have more than one tag (e.g. `[grammar, writing]`), and it'll show up on every matching page. `tools`, `digital-tools`, and `games` are A-Z (not level-based) pages — everything else groups by level. Tag badges always display in the canonical order defined in `_data/tag_order.yml`, regardless of the order you list them in front matter.
+Each tag both colours the badge and decides which page(s) the lesson appears on. Use one of these exact values: `reading`, `listening`, `speaking`, `writing`, `vocabulary`, `grammar`, `literature`, `novels`, `short-stories`, `poetry`, `literary-devices`, `author-studies`, `themed-series`, `book-series`, `culture`, `cross-curricular`, `tools`, `digital-tools`, `games`. A lesson can have more than one tag (e.g. `[grammar, writing]`), and it'll show up on every matching page. `tools`, `digital-tools`, and `games` are A-Z (not level-based) pages — everything else groups by level. Tag badges always display in the canonical order defined in `_data/tag_order.yml`, regardless of the order you list them in front matter.
 
 ### Grammar topics (Grammar page only)
 
@@ -32,7 +32,7 @@ Posts tagged `grammar` can also set `grammar_topic:` (one value, e.g. `"Passive 
 
 ### Richer lesson pages (optional)
 
-The lesson layout supports extra front matter for a fuller page — banner image color (auto-picked from your first tag), learning objectives, a side image, video exercises, and an episode picker for multi-part series:
+The lesson layout supports extra front matter for a fuller page — banner image colour (auto-picked from your first tag), learning objectives, a side image, video exercises, and an episode picker for multi-part series:
 
 ```yaml
 ---
@@ -47,7 +47,7 @@ tagline: "What will I learn?"
 intro: "This lesson series uses clips from the documentary Our Planet..."
 image: /assets/lessons/our-planet/lesson-1.jpg
 learning_goals:
-  - You recognize and understand spoken English in different accents and speeds.
+  - You recognise and understand spoken English in different accents and speeds.
   - You expand your vocabulary around nature, climate, and biodiversity.
 exercises:
   - title: "Who is David Attenborough?"
@@ -113,5 +113,5 @@ Local `jekyll serve` isn't fully set up in this environment yet (Ruby's installe
 - `_layouts/post.html` — the lesson detail page template
 - `_includes/level-listing.html` / `abc-listing.html` — shared templates behind Grammar/Vocabulary/Library/Tools/etc.
 - `assets/lessons/` — downloadable materials and images, one folder per lesson/series
-- `public/css/hyde.css` — all site styling (colors, fonts, layout)
+- `public/css/hyde.css` — all site styling (colours, fonts, layout)
 - Root `.html` files (`grammar.html`, `library.html`, `reading.html`, etc.) — one per nav page, each just front matter + an include call
