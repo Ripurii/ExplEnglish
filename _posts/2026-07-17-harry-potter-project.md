@@ -7,8 +7,7 @@ tags: [vocabulary, reading, speaking, writing, novels, culture, book-series]
 date: 2026-07-17
 lesson_series: harry-potter-project
 series_home: true
-episodes_heading: "Chapters"
-episodes_subtitle: "Use the dropdown in the sidebar to jump to a chapter's teacher page."
+hide_episodes_heading: true
 chapters:
   - label: "Project Launch"
     teacher_page_url: /harry-potter-project/launch

@@ -352,7 +352,7 @@ layout: default
   <span class="section-divider-line"></span>
 </div>
 <div class="lesson-episodes">
-  <h2 class="lesson-heading">{{ page.episodes_heading | default: "Episodes" }}</h2>
+  {% unless page.hide_episodes_heading %}<h2 class="lesson-heading">{{ page.episodes_heading | default: "Episodes" }}</h2>{% endunless %}
   {% if page.episodes_subtitle %}<p class="content-subtitle">{{ page.episodes_subtitle }}</p>{% endif %}
   {% if page.chapters %}
     {% for chapter in page.chapters %}
