@@ -1,0 +1,41 @@
+{% comment %} Opt-in simple tool layout: full-width poster, then Lesson Goals | Info & Printables. {% endcomment %}
+{% if page.poster %}
+<div class="lesson-poster">
+  <img src="{{ site.baseurl }}{{ page.poster }}" alt="{{ page.poster_alt | default: page.title }}">
+</div>
+{% endif %}
+
+{% if page.learning_goals or page.printables %}
+<div class="section-divider">
+  <span class="section-divider-line"></span>
+</div>
+<div class="lesson-two-col">
+  {% if page.learning_goals %}
+  <div class="lesson-col">
+    <h2 class="lesson-section-heading">Lesson Goals</h2>
+    <ul class="lesson-goals-list">
+      {% for goal in page.learning_goals %}<li>{{ goal }}</li>{% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+
+  <div class="lesson-col">
+    <h2 class="lesson-section-heading">Info &amp; Printables</h2>
+    {% if page.printables %}
+    <div class="lesson-pill-group">
+      {% for item in page.printables %}
+        {% if item.url %}<a class="lesson-pill" href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ site.baseurl }}{{ item.url }}{% endif %}" download>{{ item.label }}</a>
+        {% else %}<span class="lesson-pill lesson-pill-placeholder">{{ item.label }}</span>{% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if page.print_note %}<p>{{ page.print_note }}</p>{% endif %}
+    {% if page.print_steps %}
+    <p class="lesson-goals-label">How to print it poster-sized</p>
+    <ol class="lesson-goals-list">
+      {% for step in page.print_steps %}<li>{{ step }}</li>{% endfor %}
+    </ol>
+    {% endif %}
+  </div>
+</div>
+{% endif %}

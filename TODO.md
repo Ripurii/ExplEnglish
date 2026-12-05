@@ -14,30 +14,42 @@ matter, then update this file.
 
 - [x] British Tapestry
 - [x] Motivation Sheet
-- [x] Edgar Allan Poe Bingo — live. 7 texts x 20 questions (6 stories +
-      Annabel Lee) plus a 20-question Life of Poe set in
-      `_data/poe_bingo.yml`. Still optional: drop a `bingo-cards.pdf` into
-      `assets/lessons/edgar-allan-poe-bingo/` to activate the download
-      button (the page works without it; the button just 404s until then).
+- [x] BBBB-method — A1 tool page: description, full-width poster, lesson goals +
+      downloadable poster PDF with poster-sized printing instructions
+- [x] Edgar Allan Poe Bingo
+  - [x] 7 texts x 20 questions (6 stories + Annabel Lee) in `_data/poe_bingo.yml`
+  - [x] 20-question Life of Poe set
+  - [ ] Optional: add `bingo-cards.pdf` to `assets/lessons/edgar-allan-poe-bingo/`
+        to activate the download button (page works without it; button 404s until then)
 
 ## Ongoing
 
-- [ ] Harry Potter Project — Project Launch (teacher page + Sorting Ceremony
-      wheel) and Chapter 1 (teacher page + Lesson 1 + Lesson 2) are built;
-      Chapters 2-17 still need real teacher pages and lesson content.
-      Lesson 1 has a test Google Drive video embed.
-- [ ] Our Planet — 8 episodes x 2 lessons scaffolded with placeholder lesson
-      phases/info; Episode 1 has real exercises (Prior Knowledge, Video 1
-      matching + multiple choice). Episodes 2-8 still need real content.
-      - [ ] Episode 1: add a "Should Netflix intervene?" debate activity.
-- [ ] Would You Rather — teacher page, lesson page, and the spinning wheel
-      are done; prompt list in `_data/would_you_rather.yml` can keep growing
-      whenever there are more prompts to add.
+- [ ] Harry Potter Project — Launch + Chapter 1 built; Chapters 2-17 to go
+  - [ ] Videos
+    - [ ] Replace the test Google Drive embed (Ch 1 Lesson 1) with the real video
+    - [ ] Add a video per lesson for Chapters 2-17
+    - [ ] Share each Drive file as "anyone with the link" so the embed loads
+  - [ ] Booklet
+    - [ ] Extend the Reader booklet to Chapters 2-17 (Chapter 1 done)
+  - [ ] PowerPoints
+    - [ ] One slide deck per lesson for Chapters 2-17
+  - [ ] Banners
+    - [ ] Replace auto-generated with hand crops — 1600x500 (3.2:1), subject
+          centred, no text; reuse `01-castle.jpg` ... `18-owl.jpg`
+    - [ ] `02/03/04/08/09/18` are night-sky composites — give hand crops their own background
+  - [ ] Teacher pages + lessons
+    - [ ] Build Chapters 2-17 (4-exercise lesson structure; House Cup / HousePoints)
+- [ ] Our Planet
+  - [x] Episode 1 — real exercises (Prior Knowledge, Video 1 matching + multiple choice)
+  - [ ] Episodes 2-8 — real content (currently placeholder lesson phases/info)
+  - [ ] Episode 1 — add a "Should Netflix intervene?" debate activity
+- [ ] Would You Rather
+  - [x] Teacher page, lesson page, spinning wheel
+  - [ ] Keep growing the prompt list in `_data/would_you_rather.yml`
 
 ## Not started (stub pages, "Content coming soon")
 
 - [ ] Actionbound
-- [ ] BBBB-method
 - [ ] Blind Drawing
 - [ ] Blooket
 - [ ] Conversation Cards

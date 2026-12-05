@@ -71,6 +71,8 @@ layout: default
   {% endif %}
 </div>
 
+{% if page.tool_page %}{% include tool-page.html %}{% endif %}
+
 {% if page.lesson_number and series_home.chapters %}
 {% assign prev_url = nil %}{% assign prev_label = nil %}
 {% assign next_url = nil %}{% assign next_label = nil %}
@@ -247,7 +249,7 @@ layout: default
 </div>
 {% endif %}
 
-{% if page.learning_goals %}
+{% if page.learning_goals and page.tool_page != true %}
 <div class="section-divider">
   <span class="section-divider-line"></span>
 </div>
