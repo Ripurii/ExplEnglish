@@ -6,7 +6,7 @@ level: B1
 tags: [culture, reading, speaking, grammar, writing]
 grammar_topic: "Relative Pronouns"
 date: 2026-07-17
-intro: "In this lesson, students familiarize themselves with the grammar subject 'relative pronouns' while simultaneously identifying cultural aspects of British culture and art in a playful manner and familiarizing themselves with stereotypes. This cross-curricular lesson plan entails art and citizenship lesson goals as well."
+intro: "In this lesson, students familiarise themselves with the grammar subject 'relative pronouns' while simultaneously identifying cultural aspects of British culture and art in a playful manner and familiarising themselves with stereotypes. This cross-curricular lesson plan entails art and citizenship lesson goals as well."
 learning_goals:
   - Students can identify the main idea and key details in an informational text about Comfort Blanket.
   - Students can identify and explain at least five British cultural symbols represented in Comfort Blanket.
