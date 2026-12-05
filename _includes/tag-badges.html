@@ -1,5 +1,10 @@
 {% assign remaining = include.tags %}
+{%- comment -%} Level tags (a1-c2) render first, so they sit next to the level badge rather than trailing at the end. {%- endcomment -%}
+{% assign level_tags = "a1,a2,b1,b2,c1,c2" | split: "," %}
+{% for slug in level_tags %}
+  {% if remaining contains slug %}<span class="badge badge-tag tag-{{ slug }}">{{ slug | upcase }}</span>{% assign remaining = remaining | where_exp: 't', 't != slug' %}{% endif %}
+{% endfor %}
 {% for slug in site.data.tag_order %}
-  {% if include.tags contains slug %}<span class="badge badge-tag tag-{{ slug }}">{{ slug | capitalize }}</span>{% assign remaining = remaining | where_exp: 't', 't != slug' %}{% endif %}
+  {% if remaining contains slug %}<span class="badge badge-tag tag-{{ slug }}">{{ slug | capitalize }}</span>{% assign remaining = remaining | where_exp: 't', 't != slug' %}{% endif %}
 {% endfor %}
 {% for tag in remaining %}<span class="badge badge-tag tag-{{ tag | slugify }}">{{ tag | capitalize }}</span>{% endfor %}
