@@ -16,8 +16,8 @@ printables:
     url: /assets/lessons/bbbb-method/bbbb-poster.pdf
 print_note: "Print the poster and hang it where everyone can see it, so students can follow the four steps during every lesson."
 print_steps:
-  - "Download and open the PDF, then press Ctrl + P (Windows) or Cmd + P (Mac)."
-  - "Choose your printer and set the paper size to A3 for a large poster, or A4 if that is all you have."
-  - "Set the orientation to Portrait and the scale to \"Fit to page\"."
-  - "For an extra-large poster, pick \"Poster\" or \"Tile\" mode (or set the scale to 200%) to split it across several sheets, then tape them together."
+  - "With the PDF open in Google Chrome, click the print icon at the top right of the viewer (or press Ctrl + P on Windows, Cmd + P on Mac)."
+  - "Under Destination, choose your printer. Open \"More settings\" and set the paper size to A3 for a large poster, or A4 if that is all you have."
+  - "Set the layout to Portrait and the scale to \"Fit to printable area\" so the poster fills the page."
+  - "For an extra-large poster, click \"Print using system dialog\" and choose your printer's \"Poster\" or \"Tile\" mode (or set a custom scale like 200%) to split it across several sheets, then tape them together."
 ---
