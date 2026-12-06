@@ -52,8 +52,8 @@ matter, then update this file.
   - [x] Environment — The Skeleton Coast, The Life Cycle of a Frog, Killer Plants, Turtles & Tortoises, Saharan Dust, Soil, The Tropics, Spotted Lake, Bats, Bumblebees, Cat Thumbs, Chickens, Cocoa and Cacao, Dock Leaves, Extinction, Killer Whales, Penguins, Woodlice: booklet + answer key each
   - [ ] Space
   - [ ] Transport
-  - [x] Technology — GPS: booklet + answer key
-  - [ ] Science
+  - [x] Technology — GPS, Alexa, Antivirus Software, Binary Code, Data Roaming, Digital Pens, Drone Racing, Designed to Break, Loudspeakers, Multicopters, Noise-Cancelling Headphones, Time-Lapse Photography: booklet + answer key each
+  - [x] Science — Barbecue Science, Cyborg Plants, Metals in Your Phone, Rubbish Islands, Seabed Mining: booklet + answer key each
   - [ ] History
 
 ## Not started (stub pages, "Content coming soon")
