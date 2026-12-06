@@ -22,10 +22,12 @@ lesson_phases:
       text: "With the article closed, students complete the 3-2-1 challenge: three interesting facts, two new words they can explain, and one question they still have. For differentiation, students who finish early then research and find the answer to the question they still have."
 info:
   duration_detail: "One lesson of 30 - 45 minutes"
-  printables_note: "The student booklet contains the article, a word bank (English and Dutch) and every worksheet."
+  printables_note: "The student booklet contains the article, a word bank (English and Dutch) and every worksheet. The answer key is for teachers."
   printables:
     - label: "Student booklet"
       url: /assets/lessons/101-facts/turtles-tortoises-booklet.pdf
+    - label: "Answer key (teacher)"
+      url: /assets/lessons/101-facts/turtles-tortoises-key.pdf
   extra_materials:
     - label: "Lesson PowerPoint"
       url: /assets/lessons/101-facts/turtles-tortoises-lesson.pptx
