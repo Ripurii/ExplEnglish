@@ -14,7 +14,6 @@ _site
 *.zip
 *.vi
 *~
-
 # OS or Editor folders
 .DS_Store
 ._*
@@ -28,14 +27,16 @@ nbproject
 *.sublime-project
 *.sublime-workspace
 .idea
-
 # Komodo
 *.komodoproject
 .komodotools
-
 # grunt-html-validation
 validation-status.json
 validation-report.json
-
 # Folders to ignore
 node_modules
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
+Gemfile.lock
