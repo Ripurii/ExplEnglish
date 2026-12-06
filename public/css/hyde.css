@@ -764,8 +764,6 @@ a.lesson-row:hover {
 }
 .fact-text-item + .fact-text-item {
   margin-top: .9rem;
-  padding-top: .9rem;
-  border-top: 1px dashed var(--color-border);
 }
 .fact-text-title {
   font-size: .9rem;
