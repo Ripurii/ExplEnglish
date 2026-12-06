@@ -746,11 +746,6 @@ a.lesson-row:hover {
   border-top: 1px solid var(--color-border);
   padding-top: .6rem;
 }
-@media (min-width: 40em) {
-  .fact-subject--has-texts {
-    grid-column: 1 / -1;
-  }
-}
 .fact-subject-title {
   font-size: 1rem;
   margin: 0 0 .6rem;
