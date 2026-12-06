@@ -21,6 +21,8 @@ matter, then update this file.
   - [x] 20-question Life of Poe set
   - [ ] Optional: add `bingo-cards.pdf` to `assets/lessons/edgar-allan-poe-bingo/`
         to activate the download button (page works without it; button 404s until then)
+- [x] Guess Who — A2 speaking/grammar game: 5 lesson goals, A4 board printables
+      (25 & 49 characters) + vocabulary lists (A1, A2, adjectives & adverbs)
 
 ## Ongoing
 
@@ -46,6 +48,13 @@ matter, then update this file.
 - [ ] Would You Rather
   - [x] Teacher page, lesson page, spinning wheel
   - [ ] Keep growing the prompt list in `_data/would_you_rather.yml`
+- [ ] 101 Facts — reading texts from an old facts book, by topic (hub spans B1-C2)
+  - [x] Environment — The Skeleton Coast (B1): booklet + answer key as printables
+  - [ ] Space
+  - [ ] Transport
+  - [ ] Technology
+  - [x] Science — The Life Cycle of a Frog (B1): booklet + answer key as printables
+  - [ ] History
 
 ## Not started (stub pages, "Content coming soon")
 
@@ -58,13 +67,14 @@ matter, then update this file.
 - [ ] Escape Rooms
 - [ ] Exit Ticket
 - [ ] Flipped Classroom
-- [ ] Guess Who
 - [ ] Horoscope
 - [ ] How It's Made
 - [ ] Interview with a Monster
 - [ ] National Geographic 101
+- [ ] National Geographic Voices
 - [ ] Paper Plane
 - [ ] The FableCottage (short stories)
+- [ ] Sherlock Holmes Riddles
 - [ ] Simon Says
 - [ ] Ted-Ed
 - [ ] The Noun Project
