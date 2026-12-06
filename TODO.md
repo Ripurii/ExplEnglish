@@ -49,10 +49,10 @@ matter, then update this file.
   - [x] Teacher page, lesson page, spinning wheel
   - [ ] Keep growing the prompt list in `_data/would_you_rather.yml`
 - [ ] 101 Facts — reading texts from an old facts book, by topic (hub spans B1-C2)
-  - [x] Environment — The Skeleton Coast, The Life Cycle of a Frog, Killer Plants, Turtles & Tortoises, Saharan Dust, Soil, The Tropics, Spotted Lake: booklet + answer key each
+  - [x] Environment — The Skeleton Coast, The Life Cycle of a Frog, Killer Plants, Turtles & Tortoises, Saharan Dust, Soil, The Tropics, Spotted Lake, Bats, Bumblebees, Cat Thumbs, Chickens, Cocoa and Cacao, Dock Leaves, Extinction, Killer Whales, Penguins, Woodlice: booklet + answer key each
   - [ ] Space
   - [ ] Transport
-  - [ ] Technology
+  - [x] Technology — GPS: booklet + answer key
   - [ ] Science
   - [ ] History
 
