@@ -6,7 +6,7 @@ level: B1
 date: 2026-12-06
 lesson_series: 101-facts
 duration: 30-45 min
-intro: "A B1 reading-comprehension lesson about how a frog grows from spawn to adult — from a clutch of 3,000 to 6,000 eggs, through tadpoles that breathe with external then internal gills, sprout back legs before front legs and slowly reabsorb their tails, to a young frog that leaves the water after about sixteen weeks. Students sharpen their close-reading skills through before-, while- and after-reading tasks, separating fact from assumption and hunting for evidence in the text."
+intro: "A B1 reading-comprehension lesson that follows a frog through its life cycle, from spawn and tadpole to fully grown adult. Students sharpen their close-reading skills through before-, while- and after-reading tasks, separating fact from assumption and hunting for evidence in the text."
 learning_goals:
   - Students can identify the main idea of an informative text about the life cycle of a frog.
   - Students can work out the meaning of unfamiliar vocabulary using context.

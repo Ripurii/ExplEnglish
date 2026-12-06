@@ -53,7 +53,7 @@ matter, then update this file.
   - [ ] Space
   - [ ] Transport
   - [ ] Technology
-  - [x] Science — The Life Cycle of a Frog (B1): booklet + answer key as printables
+  - [x] Science — The Life Cycle of a Frog, Killer Plants (B1): booklet + answer key each (both also cross-listed under Environment)
   - [ ] History
 
 ## Not started (stub pages, "Content coming soon")
