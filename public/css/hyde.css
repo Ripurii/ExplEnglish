@@ -746,6 +746,11 @@ a.lesson-row:hover {
   border-top: 1px solid var(--color-border);
   padding-top: .6rem;
 }
+@media (min-width: 40em) {
+  .fact-subject--has-texts {
+    grid-column: 1 / -1;
+  }
+}
 .fact-subject-title {
   font-size: 1rem;
   margin: 0 0 .6rem;
@@ -754,16 +759,23 @@ a.lesson-row:hover {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: .9rem;
+}
+@media (min-width: 30em) {
+  .fact-text-list {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 .fact-text-item {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-.fact-text-item + .fact-text-item {
-  margin-top: .9rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .6rem;
+  padding: .85rem;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
 }
 .fact-text-title {
   font-size: .9rem;

@@ -1,6 +1,6 @@
 <div class="fact-subjects">
   {% for subject in include.subjects %}
-  <div class="fact-subject">
+  <div class="fact-subject{% if subject.texts %} fact-subject--has-texts{% endif %}">
     <h3 class="fact-subject-title">{{ subject.label }}</h3>
     {% if subject.texts %}
     <ul class="fact-text-list">
