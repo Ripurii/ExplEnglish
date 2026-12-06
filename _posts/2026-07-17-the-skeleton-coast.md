@@ -3,7 +3,6 @@ layout: post
 title: "The Skeleton Coast"
 status: "finished"
 level: B1
-tags: [reading, themed-series, cross-curricular]
 date: 2026-07-17
 lesson_series: 101-facts
 duration: 30-45 min

@@ -29,9 +29,13 @@
 {% else %}
   {% assign tag_lessons = site.posts %}
 {% endif %}
+{% comment %} A lesson series is represented by its hub (series_home); hide member lessons from the A-Z listing. {% endcomment %}
+{% assign tag_lessons = tag_lessons | where_exp: 'lesson', 'lesson.series_home or lesson.lesson_series == nil' %}
 {% assign tag_lessons = tag_lessons | where: 'status', 'finished' | sort: 'title' %}
 {% assign grouped = tag_lessons | group_by_exp: 'lesson', 'lesson.title | replace_first: "The ", "" | slice: 0 | upcase' %}
-{% assign az_letters = "A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z" | split: "," %}
+{% comment %} "#" collects titles that start with a digit (e.g. "101 Facts"), so they aren't dropped from the A-Z rail. {% endcomment %}
+{% assign az_letters = "#,A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V,W,X,Y,Z" | split: "," %}
+{% assign digits = "0,1,2,3,4,5,6,7,8,9" | split: "," %}
 
 <div id="{{ include.slug }}-groups">
   {% for letter in az_letters %}
@@ -41,7 +45,13 @@
       <span class="section-divider-line"></span>
     </div>
     {% for group in grouped %}
-      {% if group.name == letter %}
+      {% assign render_here = false %}
+      {% if letter == "#" %}
+        {% if digits contains group.name %}{% assign render_here = true %}{% endif %}
+      {% elsif group.name == letter %}
+        {% assign render_here = true %}
+      {% endif %}
+      {% if render_here %}
       <ul class="lesson-list">
         {% for lesson in group.items %}
         <li>
