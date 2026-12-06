@@ -49,11 +49,11 @@ matter, then update this file.
   - [x] Teacher page, lesson page, spinning wheel
   - [ ] Keep growing the prompt list in `_data/would_you_rather.yml`
 - [ ] 101 Facts — reading texts from an old facts book, by topic (hub spans B1-C2)
-  - [x] Environment — The Skeleton Coast (B1): booklet + answer key as printables
+  - [x] Environment — The Skeleton Coast, The Life Cycle of a Frog, Killer Plants (B1): booklet + answer key each
   - [ ] Space
   - [ ] Transport
   - [ ] Technology
-  - [x] Science — The Life Cycle of a Frog, Killer Plants (B1): booklet + answer key each (both also cross-listed under Environment)
+  - [ ] Science
   - [ ] History
 
 ## Not started (stub pages, "Content coming soon")
