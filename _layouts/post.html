@@ -285,7 +285,7 @@ layout: default
 
 {% if page.chapter_info %}
 <div class="section-divider">
-  <span class="section-divider-label">Chapter Info</span>
+  <span class="section-divider-label">{{ page.materials_label | default: "Chapter Info" }}</span>
   <span class="section-divider-line"></span>
 </div>
 <div class="lesson-prose">
