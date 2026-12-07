@@ -43,8 +43,14 @@ chapters:
       - label: "Lesson 2"
         url: /harry-potter-project/chapter-4/lesson-2
   - label: "Chapter 5: Diagon Alley"
+    teacher_page_url: /harry-potter-project/chapter-5
     lessons:
       - label: "Lesson 1"
+        url: /harry-potter-project/chapter-5/lesson-1
+      - label: "Lesson 2"
+        url: /harry-potter-project/chapter-5/lesson-2
+      - label: "Lesson 3"
+        url: /harry-potter-project/chapter-5/lesson-3
   - label: "Chapter 6: The Journey from Platform Nine and Three-Quarters"
     lessons:
       - label: "Lesson 1"
