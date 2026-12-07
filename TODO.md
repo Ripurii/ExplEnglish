@@ -64,7 +64,7 @@ matter, then update this file.
   - [x] Transport — Jetboards, VTOL Aircraft, The World's Largest Ship, Train Drivers, Hyperloop, Plane Windows, Airless Tyres, Road Sweepers, Race Suits, Aerodynamics, Car Air Conditioning, Torpedoes, Real-Time Traffic Data, Countersteering, The Super Yacht Sub, BMX Bikes, Eco-Friendly Aviation, The Boeing 377 Stratocruiser: booklet + answer key each
   - [x] Technology — GPS, Alexa, Antivirus Software, Binary Code, Data Roaming, Digital Pens, Drone Racing, Designed to Break, Loudspeakers, Multicopters, Noise-Cancelling Headphones, Time-Lapse Photography, Cyborg Plants, Metals in Your Phone, Rubbish Islands, Seabed Mining: booklet + answer key each
   - [x] Science — Barbecue Science, Synesthesia, Biofilm, The Five-Second Rule, Toast, Junk DNA, Radioactive Dating, Baking Bread, Boomerangs, Male and Female Brains, Hunger, Muscle Cramps, Hives, Food Preservation, Noise Headaches, Weather Forecasts: booklet + answer key each
-  - [ ] History
+  - [x] History — Roman Law, Tudor Beauty, Traditional Healers, The American GI, Typewriters, Greek Theatre, The Victorian Maid, The White Flag, The Mexican Revolution, The Blitz, The Origins of Pubs, Anderson Shelters, Early Drones, Language Loss, Democratic Elections, Early Firefighters, The Black Hawk: booklet + answer key each
 
 ## Not started (stub pages, "Content coming soon")
 
