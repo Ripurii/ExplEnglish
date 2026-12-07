@@ -25,7 +25,9 @@
 
 <div id="{{ include.slug }}-groups">
   {% for level in cefr_levels %}
-    {% assign level_lessons = tag_lessons | where_exp: 'lesson', 'lesson.level == level' %}
+    {% comment %} A lesson belongs under a level if its level field matches OR it carries that level as a tag (e.g. a differentiated B1/B2 lesson tagged b1 + b2 shows under both). {% endcomment %}
+    {% assign level_tag = level | downcase %}
+    {% assign level_lessons = tag_lessons | where_exp: 'lesson', 'lesson.level == level or lesson.tags contains level_tag' %}
     <div class="letter-group" data-letter="{{ level }}">
       <div class="section-divider">
         <span class="section-divider-label">{{ level }}</span>
