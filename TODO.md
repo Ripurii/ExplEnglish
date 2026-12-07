@@ -26,10 +26,11 @@ matter, then update this file.
 
 ## Ongoing
 
-- [ ] Harry Potter Project — Launch + Chapter 1 built; Chapters 2-17 to go
+- [ ] Harry Potter Project — Launch + Chapters 1-5 built (teacher pages + lessons, through lesson 11 / Diagon Alley); Chapters 6-17 to go
   - [ ] Videos
     - [ ] Replace the test Google Drive embed (Ch 1 Lesson 1) with the real video
-    - [ ] Add a video per lesson for Chapters 2-17
+    - [ ] Add the Drive video embeds to Diagon Alley lessons 9-11 (pages built, video_url blank; lesson 11 compressed and ready to upload)
+    - [ ] Add a video per lesson for Chapters 6-17
     - [ ] Share each Drive file as "anyone with the link" so the embed loads
   - [ ] Booklet
     - [ ] Extend the Reader booklet to Chapters 2-17 (Chapter 1 done)
@@ -40,7 +41,8 @@ matter, then update this file.
           centred, no text; reuse `01-castle.jpg` ... `18-owl.jpg`
     - [ ] `02/03/04/08/09/18` are night-sky composites — give hand crops their own background
   - [ ] Teacher pages + lessons
-    - [ ] Build Chapters 2-17 (4-exercise lesson structure; House Cup / HousePoints)
+    - [x] Chapters 1-5 teacher pages + lessons (4-exercise structure; House Cup) — Diagon Alley = 3 lessons (9-11)
+    - [ ] Build Chapters 6-17 (4-exercise lesson structure; House Cup / HousePoints)
 - [ ] Our Planet
   - [x] Episode 1 — real exercises (Prior Knowledge, Video 1 matching + multiple choice)
   - [ ] Episodes 2-8 — real content (currently placeholder lesson phases/info)
