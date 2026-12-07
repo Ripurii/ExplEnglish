@@ -160,7 +160,7 @@ lessons:
     lesson_phases:
       phases:
         - label: "Source reading (10 min)"
-          text: "Find your arguments. B1 — extension: revise your gym essay or practise a new topic using the final challenge. B2 — \"The gym trend\", pages 23–26 (read both articles). Both levels: highlight arguments, select three on each side and paraphrase them."
+          text: "Find your arguments. B1 — \"Geotagging\", pages 21–23 (read the combined article). B2 — \"The gym trend\", pages 23–26 (read both articles). Both levels: highlight arguments, select three on each side and paraphrase them."
         - label: "Planning (8 min)"
           text: "Build your argument bank — three advantages and three disadvantages, each with an explanation, and choose one improvement target from your previous self-reflection."
         - label: "Writing (20 min)"
@@ -179,7 +179,7 @@ lessons:
     lesson_phases:
       phases:
         - label: "Peer review (15 min)"
-          text: "Swap booklets and use a different-coloured pen. Read the whole essay, mark errors and missing structure or arguments, then complete the review rubric (B1: revise your extension essay; B2 pages 27–28), give a grade and explain it."
+          text: "Swap booklets and use a different-coloured pen. Read the whole essay, mark errors and missing structure or arguments, then complete the review rubric (B1 pages 24–25; B2 pages 27–28), give a grade and explain it."
         - label: "Assessment"
           text: "Grade with the rubric — Structure 8, Accuracy (grammar 5 + spelling 5), Style 2. Total 20, optional +1 bonus; maximum grade 10 via the booklet grade table."
         - label: "Feedback (5 min)"

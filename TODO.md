@@ -24,14 +24,13 @@ matter, then update this file.
 - [x] Guess Who — A2 speaking/grammar game: 5 lesson goals, A4 board printables
       (25 & 49 characters) + vocabulary lists (A1, A2, adjectives & adverbs)
 - [x] Essay Writing — B1/B2 differentiated writing series (9 lessons + final test)
-      on one hub page: goals + per-lesson phases pulled from the PowerPoint,
-      Materials block (corrected PowerPoint + booklets B1/B2 + writing tests B1/B2).
-      PowerPoint proofread & fixed (goals "my"→"their" ×7; blank Lesson 8 B1 page
-      range → extension). Open question for the user: the booklet & test **marking
-      rubrics are in Dutch** (standard NL grading grid, like the bilingual word banks
-      elsewhere) — confirm whether that is intended or should be translated; the PDFs
-      can't be edited here, so any fix needs regenerating them. Minor AE spellings in
-      B2 booklet (favorite/organizing/favor) + B1 "programs" also need a regen to fix.
+      on one hub page: goals + per-lesson phases from the PowerPoint, Materials block
+      (PowerPoint + booklets B1/B2 + writing tests B1/B2). Proofread & regenerated:
+      goals "my"→"their", AE→BE spellings fixed, and B1 aligned to a 4th essay
+      (Geotagging) to match B2. By the teacher's choice, all marking/grading/
+      self-assessment stays in Dutch (grading grid + self-reflection checklist);
+      everything else English. The writing-guide intro + paragraph-structure table
+      (booklet p2) are still Dutch — left as-is for now (teaching scaffolding).
 
 ## Ongoing
 
