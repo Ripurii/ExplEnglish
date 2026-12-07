@@ -2,9 +2,8 @@
 layout: post
 title: "Essay Writing"
 status: "finished"
-level: "B1/B2"
 date: 2026-12-07
-tags: [writing, vocabulary, grammar]
+tags: [b1, b2, writing, speaking, vocabulary, grammar]
 duration: 9 lessons + test
 intro: "A writing lesson with built-in differentiation on different levels within your classroom. Pick booklet B1, B2 or both. The final lesson is in the form of a written debate to help your students quickfire arguments. This lesson series includes 9 lessons and includes a final test."
 lessons:
