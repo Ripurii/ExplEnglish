@@ -75,7 +75,8 @@ nav_group: home
     <span class="section-divider-label">Latest</span>
     <span class="section-divider-line"></span>
   </div>
-  {% assign latest_lessons = site.posts | where: 'status', 'finished' | sort: 'date' | reverse %}
+  {% comment %} A lesson series is represented by its hub (series_home); hide member lessons from Latest. {% endcomment %}
+  {% assign latest_lessons = site.posts | where_exp: 'lesson', 'lesson.series_home or lesson.lesson_series == nil' | where: 'status', 'finished' | sort: 'date' | reverse %}
   {% if latest_lessons.size > 0 %}
   <ul class="lesson-list">
     {% for lesson in latest_lessons limit:5 %}
