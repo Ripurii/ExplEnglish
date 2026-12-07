@@ -7,24 +7,6 @@ date: 2026-12-07
 tags: [writing, vocabulary, grammar]
 duration: 9 lessons + test
 intro: "A writing lesson with built-in differentiation on different levels within your classroom. Pick booklet B1, B2 or both. The final lesson is in the form of a written debate to help your students quickfire arguments. This lesson series includes 9 lessons and includes a final test."
-materials_label: "Materials"
-chapter_info:
-  - text: "Teach from the slide deck or straight from this page — one PowerPoint covers all nine lessons."
-    buttons:
-      - label: "Lesson PowerPoint"
-        url: /assets/lessons/essay-writing/essay-writing-powerpoint.pptx
-  - text: "Differentiated student booklets — choose B1, B2, or hand out both and let students pick their level."
-    buttons:
-      - label: "Student booklet B1"
-        url: /assets/lessons/essay-writing/essay-writing-booklet-b1.pdf
-      - label: "Student booklet B2"
-        url: /assets/lessons/essay-writing/essay-writing-booklet-b2.pdf
-  - text: "The series ends with a differentiated writing test (a 200-word pro–con essay on mobile phones at school)."
-    buttons:
-      - label: "Writing test B1"
-        url: /assets/lessons/essay-writing/essay-writing-test-b1.pdf
-      - label: "Writing test B2"
-        url: /assets/lessons/essay-writing/essay-writing-test-b2.pdf
 lessons:
   - label: "Lesson 1 — Practice essay 1: Are zoos a good thing?"
     learning_goals:
@@ -50,6 +32,23 @@ lessons:
           text: "Write Practice Essay 1 — 200 words, four paragraphs, three advantages, three disadvantages, at least 12 linking words, every argument in your own words. Booklet pages 5–6."
     info:
       duration_detail: "Roughly 50 minutes"
+      printables_note: "One PowerPoint and two differentiated booklets cover the whole series — pick B1, B2 or both. The series ends with a differentiated writing test."
+      printable_groups:
+        - label: "Student booklets"
+          items:
+            - label: "Student booklet B1"
+              url: /assets/lessons/essay-writing/essay-writing-booklet-b1.pdf
+            - label: "Student booklet B2"
+              url: /assets/lessons/essay-writing/essay-writing-booklet-b2.pdf
+        - label: "Writing test"
+          items:
+            - label: "Writing test B1"
+              url: /assets/lessons/essay-writing/essay-writing-test-b1.pdf
+            - label: "Writing test B2"
+              url: /assets/lessons/essay-writing/essay-writing-test-b2.pdf
+      extra_materials:
+        - label: "PowerPoint"
+          url: /assets/lessons/essay-writing/essay-writing-powerpoint.pptx
       homework: "Finish Practice Essay 1 (200 words) and bring your completed booklet to the next lesson for peer review."
   - label: "Lesson 2 — Review practice essay 1"
     learning_goals:
