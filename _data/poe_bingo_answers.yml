@@ -74,29 +74,6 @@ stories:
       - "A faint blush"
       - "A dungeon / powder store"
 
-  - id: masque-of-the-red-death
-    answers:
-      - "A plague -- bleeding pores"
-      - "Walls up in an abbey"
-      - "Seven coloured rooms"
-      - "The ebony clock"
-      - "A bloody shroud & mask"
-      - "Terror and disgust"
-      - "Prospero drops dead"
-      - "Nothing -- it's empty"
-      - "They all die"
-      - "The ebony clock"
-      - "Bleeding from the pores"
-      - "About a thousand"
-      - "Weld the bolts shut"
-      - "One room at a time"
-      - "The window colour"
-      - "Scarlet"
-      - "Blood-red light"
-      - "They freeze"
-      - "All seven"
-      - "The black room"
-
   - id: the-black-cat
     answers:
       - "A cat, Pluto"

@@ -17,7 +17,7 @@ matter, then update this file.
 - [x] BBBB-method — A1 tool page: description, full-width poster, lesson goals +
       downloadable poster PDF with poster-sized printing instructions
 - [x] Edgar Allan Poe Bingo
-  - [x] 7 texts x 20 questions (6 stories + Annabel Lee) in `_data/poe_bingo.yml`
+  - [x] 6 texts x 20 questions (5 stories + Annabel Lee) in `_data/poe_bingo.yml`
   - [x] 20-question Life of Poe set
   - [ ] Optional: add `bingo-cards.pdf` to `assets/lessons/edgar-allan-poe-bingo/`
         to activate the download button (page works without it; button 404s until then)
