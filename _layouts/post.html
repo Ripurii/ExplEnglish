@@ -2,26 +2,6 @@
 layout: default
 ---
 
-{% if page.lesson_series == 'harry-potter-project' %}
-{% assign hp_home = site.posts | where: 'lesson_series', 'harry-potter-project' | where: 'series_home', true | first %}
-{% assign hp_banners = "01-castle.jpg,02-trio.jpg,07-hbp-fire.jpg,03-knightbus.jpg,12-cave.jpg,04-hagrid.jpg,10-hedwig.jpg,14-chamber.jpg,15-goblet.jpg,13-patronus.jpg,11-cave-cover.jpg,06-platform.jpg,09-knightbus.jpg,18-owl.jpg,08-hagrid-bike.jpg,17-poa.jpg,16-ootp.jpg,05-aragog.jpg" | split: ',' %}
-{% comment %} Deterministic ordinal by page order so neighbouring pages never share a banner. {% endcomment %}
-{% assign hp_ord = 0 %}
-{% unless page.series_home %}
-  {% assign hp_counter = 0 %}
-  {% for chapter in hp_home.chapters %}
-    {% assign hp_counter = hp_counter | plus: 1 %}
-    {% if chapter.teacher_page_url == page.url %}{% assign hp_ord = hp_counter %}{% endif %}
-    {% for lesson in chapter.lessons %}
-      {% assign hp_counter = hp_counter | plus: 1 %}
-      {% if lesson.url == page.url %}{% assign hp_ord = hp_counter %}{% endif %}
-    {% endfor %}
-  {% endfor %}
-{% endunless %}
-{% assign hp_idx = hp_ord | modulo: hp_banners.size %}
-<div class="hp-banner" role="img" aria-label="Harry Potter illustration" style="background-image:url('{{ site.baseurl }}/assets/lessons/harry-potter-project/banners/{{ hp_banners[hp_idx] }}')"></div>
-{% endif %}
-
 <div class="breadcrumb">
   <a href="{{ site.baseurl }}">Home</a> / <a href="{{ site.baseurl }}/library">Library</a>
   {% if page.lesson_series %}
