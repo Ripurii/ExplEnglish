@@ -1037,12 +1037,15 @@ a.lesson-row:hover {
   margin: 0 0 1.5rem;
 }
 .lesson-video-block--framed {
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-  background-color: var(--color-content-bg);
-  padding: clamp(1rem, 3vw, 1.75rem);
+  border: 1px solid #5a4a7e;
+  border-radius: 16px;
+  color: #e9e0cf;
+  background:
+    linear-gradient(rgba(16, 9, 28, .72), rgba(9, 5, 18, .86)),
+    url('../../assets/lessons/harry-potter-escape-room/bg-galaxy.png') center/cover no-repeat;
+  padding: clamp(1rem, 3.2vw, 2rem);
   margin: 1.5rem 0;
-  box-shadow: 0 8px 26px rgba(44, 33, 23, .07);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .45);
 }
 .lesson-video-block--framed .lesson-video-row {
   margin: 0;

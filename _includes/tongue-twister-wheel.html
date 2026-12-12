@@ -86,9 +86,10 @@
 
       var sliceAngle = 360 / deck.length;
       var sliceRad = sliceAngle * Math.PI / 180;
-      var availableWidth = TEXT_R * sliceRad;
-      var fontSize = Math.max(6, Math.min(13, availableWidth / 4.2));
-      var maxChars = Math.max(5, Math.floor((R - 24) / (fontSize * 0.58)));
+      var INNER = 34, OUTER = R - 14;
+      var midR = (INNER + OUTER) / 2;
+      var fontSize = Math.max(7, Math.min(13, sliceRad * midR * 0.6));
+      var maxChars = Math.max(6, Math.floor((OUTER - INNER) / (fontSize * 0.56)));
 
       deck.forEach(function (prompt, i) {
         var a0 = i * sliceAngle;
@@ -102,12 +103,13 @@
         }));
 
         var mid = a0 + sliceAngle / 2;
-        var tp = polar(CX, CY, TEXT_R, mid);
-        var rot = (mid > 90 && mid < 270) ? mid - 180 : mid;
+        var flip = mid > 180;
+        var rot = flip ? mid + 90 : mid - 90;
+        var tp = polar(CX, CY, flip ? OUTER : INNER, mid);
         var text = svgEl('text', {
           x: tp.x, y: tp.y,
           transform: 'rotate(' + rot + ' ' + tp.x + ' ' + tp.y + ')',
-          'text-anchor': 'middle', 'dominant-baseline': 'middle',
+          'text-anchor': 'start', 'dominant-baseline': 'middle',
           class: 'wyr-slice-text', 'font-size': fontSize
         });
         text.textContent = truncate(prompt, maxChars);

@@ -10,7 +10,13 @@ learning_goals:
   - "Students can read the phonemic symbols of English (IPA)."
   - "Students can decode a phonetic transcription into ordinary spelling."
   - "Students can connect sounds to spelling and notice where the two differ."
-lesson_phases:
+example_list:
+  title: "Example sentences"
+  note: "Write one of these on the board in phonetic script and let students decode it. The plain English is shown here for you."
+  items:
+    - "/ðə ˈsʌbməriːn səbˈmɜːdʒd ˈsaɪləntli bɪˈniːθ ðə ˈʃɪmərɪŋ ˈsɜːfɪs/ &rarr; &ldquo;The submarine submerged silently beneath the shimmering surface.&rdquo;"
+    - "/sɪks ˈslɪpəri ˈsʌbməriːnz slɪpt ˈsaɪləntli pɑːst ðə ˈsʌŋkən ˈsæfaɪə ʃɪp/ &rarr; &ldquo;Six slippery submarines slipped silently past the sunken sapphire ship.&rdquo;"
+    - "/ən ɪkˈstrɔːdɪnəri ˌmiːtiəˈrɒlədʒɪst ˈθʌrəli ˈmeʒəd ði ˌætməsˈferɪk fɪˈnɒmɪnən/ &rarr; &ldquo;An extraordinary meteorologist thoroughly measured the atmospheric phenomenon.&rdquo;"
   phases:
     - label: "How to play"
       text: "Write a short sentence on the board in phonetic script, for example /ðə kwɪk braʊn fɒks/. Ask students to decode it and write the sentence in normal English."
