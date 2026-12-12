@@ -139,12 +139,14 @@ layout: default
 {% endif %}
 
 {% if page.videos %}
+{% assign vframe = '' %}{% if page.lesson_series == 'harry-potter-project' %}{% assign vframe = ' lesson-video-block--framed' %}{% endif %}
 {% for video in page.videos %}
 {% assign video_parity = forloop.index0 | modulo: 2 %}
 <div class="section-divider" id="video-{{ video.number }}">
   {% if page.videos.size > 1 %}<span class="section-divider-label">Video {{ video.number }}</span>{% endif %}
   <span class="section-divider-line"></span>
 </div>
+<div class="lesson-video-block{{ vframe }}">
 <div class="lesson-video-row{% if video_parity == 1 %} video-right{% endif %}">
   <div class="lesson-video-media">
     {% if video.video_url %}
@@ -179,6 +181,7 @@ layout: default
   {% endfor %}
 </div>
 {% endif %}
+</div>
 {% endfor %}
 {% endif %}
 
@@ -280,6 +283,32 @@ layout: default
     </div>
     {% endfor %}
   </div>
+</div>
+{% endif %}
+
+{% if page.example_list %}
+<div class="section-divider">
+  <span class="section-divider-line"></span>
+</div>
+<div class="lesson-prose">
+  <h2 class="lesson-section-heading center">{{ page.example_list.title | default: "Examples" }}</h2>
+  {% if page.example_list.note %}<p class="board-columns-note">{{ page.example_list.note }}</p>{% endif %}
+  <ul class="example-list">
+    {% for item in page.example_list.items %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+</div>
+{% endif %}
+
+{% if page.stairs_example %}
+<div class="section-divider">
+  <span class="section-divider-line"></span>
+</div>
+<div class="lesson-prose">
+  <h2 class="lesson-section-heading center">{{ page.stairs_example.title | default: "Example" }}</h2>
+  {% if page.stairs_example.note %}<p class="board-columns-note">{{ page.stairs_example.note }}</p>{% endif %}
+  <ol class="stairs">
+    {% for step in page.stairs_example.steps %}<li style="--i: {{ forloop.index0 }}">{{ step }}</li>{% endfor %}
+  </ol>
 </div>
 {% endif %}
 

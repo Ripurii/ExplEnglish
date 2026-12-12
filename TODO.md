@@ -20,6 +20,18 @@ matter, then update this file.
   - [x] Dictionary Race — warm-up race to look up ten words
   - [x] Martian — explain-a-word game (keep asking "what is that?")
   - [x] Adjective ABC — build a noun phrase with adjectives A-Z
+  - [x] Replace — change-one-letter word-chain spelling game
+  - [x] Simon Says — listening/commands game (prepositions + action verbs)
+- [x] Phonetics — C1/C2 game: decode an IPA sentence back into normal English
+- [x] Vocabulary Steps — A1/C1/C2 passive→active scale game, with a staircase
+      illustration (new `stairs_example` front-matter block + `.stairs` CSS)
+- [x] Tongue Twister Roulette — speaking/pronunciation spinning wheel (same as Would
+      You Rather): `_data/tongue_twisters.yml` + `_includes/tongue-twister-wheel.html`
+      + lesson page with the wheel
+- [x] HP lessons — framed "card" around each video + its questions
+      (`.lesson-video-block--framed`, scoped to the Harry Potter Project series)
+- [x] Example placement — generic `example_list` front-matter block renders chains in
+      the between-goals board slot (same spot as Sentence Builder's columns; used by Replace)
 - [x] Lesson Series tag/section — new "Lesson Series" tag + nav page (A-Z by level, like
       Games/Themed Series), home taxonomy pill, sidebar link, amber tag colour. Applied
       to the actual sequential series: Harry Potter Project, Our Planet, Essay Writing.
@@ -101,8 +113,6 @@ matter, then update this file.
 - [ ] Paper Plane
 - [ ] The FableCottage (short stories)
 - [ ] Sherlock Holmes Riddles
-- [ ] Simon Says
 - [ ] Ted-Ed
 - [ ] The Noun Project
 - [ ] TikTokTut
-- [ ] Tongue Twisters

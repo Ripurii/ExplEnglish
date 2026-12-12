@@ -522,6 +522,43 @@ a.sidebar-nav-item:focus {
   border-radius: 5px;
   padding: .24rem .3rem;
 }
+.example-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem auto 0;
+  max-width: 46rem;
+  display: grid;
+  gap: .55rem;
+}
+.example-list li {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: .55rem .9rem;
+  text-align: center;
+  font-size: .95rem;
+}
+.stairs {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem auto 0;
+  max-width: 44rem;
+  display: flex;
+  flex-direction: column-reverse;
+  gap: .35rem;
+}
+.stairs li {
+  align-self: flex-start;
+  margin-left: calc(var(--i, 0) * clamp(0.3rem, 2.6vw, 1.8rem));
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-bottom: 3px solid var(--color-rust);
+  border-radius: 6px;
+  padding: .4rem .85rem;
+  font-size: .9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
 
 
 /*
@@ -998,6 +1035,20 @@ a.lesson-row:hover {
   flex-direction: column;
   gap: 1rem;
   margin: 0 0 1.5rem;
+}
+.lesson-video-block--framed {
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background-color: var(--color-content-bg);
+  padding: clamp(1rem, 3vw, 1.75rem);
+  margin: 1.5rem 0;
+  box-shadow: 0 8px 26px rgba(44, 33, 23, .07);
+}
+.lesson-video-block--framed .lesson-video-row {
+  margin: 0;
+}
+.lesson-video-block--framed .lesson-video-extra-exercises {
+  margin: 1rem 0 0;
 }
 
 .video-tag {

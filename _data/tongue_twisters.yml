@@ -1,0 +1,20 @@
+# Tongue twisters for the "Tongue Twister Roulette" spinning wheel
+# (lessons/tongue-twister-roulette/lesson-1.html, via _includes/tongue-twister-wheel.html).
+#
+# To add a new twister, just add another "- ..." line below.
+# No code changes needed — the wheel picks these up automatically.
+
+- "She sells seashells by the seashore."
+- "Peter Piper picked a peck of pickled peppers."
+- "How much wood would a woodchuck chuck if a woodchuck could chuck wood?"
+- "Red lorry, yellow lorry."
+- "Unique New York."
+- "A proper copper coffee pot."
+- "Betty Botter bought some bitter butter."
+- "Fuzzy Wuzzy was a bear."
+- "I scream, you scream, we all scream for ice cream."
+- "Six slippery snails slid slowly seaward."
+- "Fresh fried fish, fish fresh fried."
+- "Three free throws."
+- "A big black bug bit a big black bear."
+- "Round the rugged rock the ragged rascal ran."
