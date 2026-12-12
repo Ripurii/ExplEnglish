@@ -1981,6 +1981,15 @@ a.lesson-episode-button-secondary:hover {
   fill: #fff;
   text-anchor: middle;
 }
+.wyr-slice-num {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  fill: #fff;
+  stroke: rgba(0, 0, 0, .22);
+  stroke-width: .6px;
+  paint-order: stroke;
+  text-anchor: middle;
+}
 .wyr-slice-text-done {
   font-size: 20px;
   fill: var(--color-text-muted);
@@ -2088,6 +2097,14 @@ a.lesson-episode-button-secondary:hover {
   color: var(--color-text-muted);
   text-transform: uppercase;
   letter-spacing: .05em;
+}
+.wyr-option-single {
+  flex: 0 1 auto;
+  max-width: 460px;
+  background-color: var(--color-rust);
+  color: #fff;
+  font-size: 1.2rem;
+  line-height: 1.4;
 }
 
 
