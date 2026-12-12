@@ -5,6 +5,6 @@
   {% if remaining contains slug %}<span class="badge badge-tag tag-{{ slug }}">{{ slug | upcase }}</span>{% assign remaining = remaining | where_exp: 't', 't != slug' %}{% endif %}
 {% endfor %}
 {% for slug in site.data.tag_order %}
-  {% if remaining contains slug %}{% capture label %}{% assign parts = slug | split: '-' %}{% for p in parts %}{{ p | capitalize }}{% unless forloop.last %} {% endunless %}{% endfor %}{% endcapture %}<span class="badge badge-tag tag-{{ slug }}">{{ label }}</span>{% assign remaining = remaining | where_exp: 't', 't != slug' %}{% endif %}
+  {% if remaining contains slug %}{% capture label %}{% assign parts = slug | split: '-' %}{% for p in parts %}{% unless forloop.first %}{{ ' ' }}{% endunless %}{{ p | capitalize }}{% endfor %}{% endcapture %}<span class="badge badge-tag tag-{{ slug }}">{{ label }}</span>{% assign remaining = remaining | where_exp: 't', 't != slug' %}{% endif %}
 {% endfor %}
-{% for tag in remaining %}{% capture label %}{% assign parts = tag | split: '-' %}{% for p in parts %}{{ p | capitalize }}{% unless forloop.last %} {% endunless %}{% endfor %}{% endcapture %}<span class="badge badge-tag tag-{{ tag | slugify }}">{{ label }}</span>{% endfor %}
+{% for tag in remaining %}{% capture label %}{% assign parts = tag | split: '-' %}{% for p in parts %}{% unless forloop.first %}{{ ' ' }}{% endunless %}{{ p | capitalize }}{% endfor %}{% endcapture %}<span class="badge badge-tag tag-{{ tag | slugify }}">{{ label }}</span>{% endfor %}
