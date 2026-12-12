@@ -3,7 +3,7 @@ layout: post
 title: "Vocabulary Bingo"
 status: "finished"
 level: A1
-tags: [a1, vocabulary, listening, games]
+tags: [vocabulary, listening, games]
 date: 2026-12-12
 duration: 5-10 min
 intro: "A nice little exit activity to review new vocabulary. Students pick a handful of words, you read out the definitions one by one in a random order, and the first person to hear all of their words called out shouts 'Bingo!'"
