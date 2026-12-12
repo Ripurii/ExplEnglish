@@ -3,7 +3,7 @@ layout: post
 title: "Harry Potter Project"
 status: "finished"
 level: B1
-tags: [vocabulary, reading, speaking, writing, novels, culture, book-series]
+tags: [vocabulary, reading, speaking, writing, novels, culture, book-series, lesson-series]
 date: 2026-07-17
 lesson_series: harry-potter-project
 series_home: true

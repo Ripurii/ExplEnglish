@@ -12,6 +12,14 @@ matter, then update this file.
 
 ## Finished
 
+- [x] Lesson Series tag/section — new "Lesson Series" tag + nav page (A-Z by level, like
+      Games/Themed Series), home taxonomy pill, sidebar link, amber tag colour. Applied
+      to the actual sequential series: Harry Potter Project, Our Planet, Essay Writing.
+      (101 Facts deliberately excluded — a pick-any resource library, not a series.)
+- [x] Sentence Builder — A1/A2 word-order game (grammar/vocabulary/speaking/writing):
+      columns on the board (Subject-Verb-Object-Place-Time), timer, build the longest or
+      most unique sentences. Intro, example-columns board (new board_example front-matter
+      block + reusable .board-columns styles), 4 phases + 3 differentiation options.
 - [x] Vocabulary Bingo — A1 exit activity (vocabulary/listening game): students pick
       5 words, teacher reads definitions aloud in random order, first to 5 wins.
       Intro, 3 lesson phases + "to be" conjugation differentiation. Single post page,

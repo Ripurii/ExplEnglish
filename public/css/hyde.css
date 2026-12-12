@@ -446,6 +446,7 @@ a.sidebar-nav-item:focus {
 .badge-tag.tag-library,
 .badge-tag.tag-themed-series,
 .badge-tag.tag-book-series,
+.badge-tag.tag-lesson-series,
 .badge-tag.tag-culture,
 .badge-tag.tag-cross-curricular,
 .badge-tag.tag-tools,
@@ -463,6 +464,63 @@ a.sidebar-nav-item:focus {
   color: var(--color-text);
   border: 1px solid var(--color-text);
   text-transform: uppercase;
+}
+
+/*
+ * Board columns (e.g. the Sentence Builder example)
+ */
+.board-columns-note {
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: .9rem;
+  max-width: 44rem;
+  margin: 0 auto 1rem;
+}
+.board-columns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: .6rem;
+  margin: 0 0 1rem;
+}
+@media (min-width: 40em) {
+  .board-columns {
+    grid-template-columns: repeat(5, 1fr);
+    gap: .75rem;
+  }
+}
+.board-column {
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background-color: var(--color-card-bg);
+  padding: .55rem .55rem .65rem;
+}
+.board-column-head {
+  margin: 0 0 .5rem;
+  text-align: center;
+  font-weight: 700;
+  font-size: .9rem;
+  color: var(--color-rust);
+  line-height: 1.15;
+}
+.board-column-sub {
+  display: block;
+  font-weight: 400;
+  font-size: .72rem;
+  color: var(--color-text-muted);
+}
+.board-column-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .3rem;
+}
+.board-column-list li {
+  text-align: center;
+  font-size: .85rem;
+  background-color: var(--color-content-bg);
+  border-radius: 5px;
+  padding: .24rem .3rem;
 }
 
 

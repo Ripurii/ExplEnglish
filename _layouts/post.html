@@ -263,6 +263,26 @@ layout: default
 </div>
 {% endif %}
 
+{% if page.board_example %}
+<div class="section-divider">
+  <span class="section-divider-line"></span>
+</div>
+<div class="lesson-prose">
+  <h2 class="lesson-section-heading center">{{ page.board_example.title | default: "Example columns" }}</h2>
+  {% if page.board_example.note %}<p class="board-columns-note">{{ page.board_example.note }}</p>{% endif %}
+  <div class="board-columns">
+    {% for col in page.board_example.columns %}
+    <div class="board-column">
+      <p class="board-column-head">{{ col.label }}{% if col.sub %}<span class="board-column-sub">{{ col.sub }}</span>{% endif %}</p>
+      <ul class="board-column-list">
+        {% for word in col.words %}<li>{{ word }}</li>{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
 {% if page.chapter_info %}
 <div class="section-divider">
   <span class="section-divider-label">{{ page.materials_label | default: "Chapter Info" }}</span>

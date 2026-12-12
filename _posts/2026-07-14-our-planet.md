@@ -3,7 +3,7 @@ layout: post
 title: "Our Planet"
 status: "finished"
 level: B1
-tags: [listening, vocabulary, themed-series, cross-curricular]
+tags: [listening, vocabulary, themed-series, cross-curricular, lesson-series]
 duration: 8 episodes
 date: 2026-07-14
 lesson_series: our-planet
