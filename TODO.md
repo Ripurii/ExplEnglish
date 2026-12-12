@@ -12,6 +12,10 @@ matter, then update this file.
 
 ## Finished
 
+- [x] Vocabulary Bingo — A1 exit activity (vocabulary/listening game): students pick
+      5 words, teacher reads definitions aloud in random order, first to 5 wins.
+      Intro, 3 lesson phases + "to be" conjugation differentiation. Single post page,
+      no printables/JS.
 - [x] British Tapestry
 - [x] Motivation Sheet
 - [x] BBBB-method — A1 tool page: description, full-width poster, lesson goals +
