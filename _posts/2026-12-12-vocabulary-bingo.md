@@ -12,8 +12,9 @@ learning_goals:
   - Students can match a spoken definition to the correct word on their own list.
   - Students can listen for specific words while the teacher reads at a natural pace.
 lesson_phases:
-  warmup: "Choose the words you want to review. Either write 15-25 words from the new vocabulary on the board, or ask students to use their own vocabulary list. Keep the matching definitions in front of you -- you will read these out, not the words themselves."
   phases:
+    - label: "Preparation"
+      text: "Choose the words you want to review. Either write 15-25 words from the new vocabulary on the board, or ask students to use their own vocabulary list. Keep the matching definitions in front of you -- you will read these out, not the words themselves."
     - label: "Make a bingo card"
       text: "Each student secretly writes down five words: five of the words from the board, or five words chosen from their vocabulary list. Those five words are their bingo card."
     - label: "Call out the clues"
