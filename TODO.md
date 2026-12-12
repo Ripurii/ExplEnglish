@@ -12,6 +12,14 @@ matter, then update this file.
 
 ## Finished
 
+- [x] Quick activities (A1, one page each, same format as Vocabulary Bingo):
+  - [x] Correcting Mistakes — starter/exit: correct a sentence of common mistakes
+  - [x] Scrabble — board crossword-style word-connection game for points
+  - [x] Damaged Property — repair-shop guessing role-play (cross-curricular: Arts/Drama)
+  - [x] Yesn't — speaking game: answer without saying "yes" or "no"
+  - [x] Dictionary Race — warm-up race to look up ten words
+  - [x] Martian — explain-a-word game (keep asking "what is that?")
+  - [x] Adjective ABC — build a noun phrase with adjectives A-Z
 - [x] Lesson Series tag/section — new "Lesson Series" tag + nav page (A-Z by level, like
       Games/Themed Series), home taxonomy pill, sidebar link, amber tag colour. Applied
       to the actual sequential series: Harry Potter Project, Our Planet, Essay Writing.

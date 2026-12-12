@@ -14,7 +14,7 @@ learning_goals:
   - Students can say and write their sentences and explain their choices to the group.
 board_example:
   title: "Example: columns on the board"
-  note: "Write a column on the board for each part of an English sentence, then fill each column with about five words. Students take one word from each column, left to right, to build a correct sentence -- and add adjectives or adverbs to make it longer."
+  note: "Write a column on the board for each part of an English sentence, then fill each column with about five words. Students take one word from each column, left to right, to build a correct sentence."
   columns:
     - label: "Subject"
       sub: "who?"
