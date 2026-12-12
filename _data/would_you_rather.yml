@@ -2,7 +2,7 @@
 # (lessons/would-you-rather/lesson-1.html, via _includes/would-you-rather-wheel.html).
 #
 # To add a new prompt, just add another "- a: ... / b: ..." pair below.
-# No code changes needed -- the wheel picks these up automatically.
+# No code changes needed — the wheel picks these up automatically.
 
 - a: "ski"
   b: "swim"

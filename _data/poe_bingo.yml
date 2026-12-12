@@ -1,12 +1,12 @@
 # Question pools for the Edgar Allan Poe Bingo question-caller wheel
 # (lessons/edgar-allan-poe-bingo/bingo.html, via _includes/poe-bingo-wheel.html).
 #
-# "stories" -- one set per short story, 20 questions each. The teacher ticks
+# "stories" — one set per short story, 20 questions each. The teacher ticks
 # the boxes for whichever stories the class has actually covered.
-# "life" -- one fixed set of 20 questions about Poe's own life, toggled the
+# "life" — one fixed set of 20 questions about Poe's own life, toggled the
 # same way as a story.
 #
-# To add a new story or question, just extend the lists below -- no code
+# To add a new story or question, just extend the lists below — no code
 # changes needed, the wheel picks it up automatically.
 
 stories:
@@ -148,7 +148,7 @@ stories:
       - "In the poem's closing lines the speaker calls Annabel Lee his life and his what?"
       - "Who is widely believed to have inspired the figure of Annabel Lee?"
       - "'Annabel Lee' is notable for being the last what that Poe completed?"
-      - "What literary device does Poe use in the line 'a love that was more than love' -- a deliberate exaggeration for effect?"
+      - "What literary device does Poe use in the line 'a love that was more than love' — a deliberate exaggeration for effect?"
       - "What device is at work when Poe repeats phrases like 'kingdom by the sea' and the name 'Annabel Lee' throughout the poem?"
       - "What sound device appears in phrases like 'the sounding sea,' where neighbouring words share the same opening consonant?"
       - "What literary device does Poe use when he gives the angels the human feeling of envy?"

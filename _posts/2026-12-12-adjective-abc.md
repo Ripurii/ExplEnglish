@@ -6,7 +6,7 @@ level: A1
 tags: [vocabulary, grammar, speaking, games]
 date: 2026-12-12
 duration: 5 min
-intro: "An alphabet-building vocabulary game. Pick a noun, then grow a string of adjectives in alphabetical order in front of it -- 'My Amazing cat', then 'My Amazing Brave cat', and on through the alphabet."
+intro: "An alphabet-building vocabulary game. Pick a noun, then grow a string of adjectives in alphabetical order in front of it — 'My Amazing cat', then 'My Amazing Brave cat', and on through the alphabet."
 learning_goals:
   - "Students can think of adjectives for each letter of the alphabet."
   - "Students can build a noun phrase with several adjectives in order."
@@ -14,7 +14,7 @@ learning_goals:
 lesson_phases:
   phases:
     - label: "Pick a noun"
-      text: "As a class or individually, choose a noun -- for example 'a cat'."
+      text: "As a class or individually, choose a noun — for example 'a cat'."
     - label: "Build the alphabet"
       text: "Add an adjective starting with A ('My Amazing cat'), then invite the next student to add one starting with B, and keep going through the alphabet."
     - label: "Keep it growing"

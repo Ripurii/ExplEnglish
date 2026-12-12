@@ -6,7 +6,7 @@ tags: [a1, a2, grammar, vocabulary, games, speaking, writing]
 grammar_topic: "Word order, adjectives and adverbs"
 date: 2026-12-12
 duration: 5 min
-intro: "A fast, flexible word-order game. Put a few columns of words on the board, start a timer, and challenge students to build sentences -- the longest one they can, or as many different ones as possible. Use it to drill word order, practise adjectives and adverbs, or recycle recent vocabulary."
+intro: "A fast, flexible word-order game. Put a few columns of words on the board, start a timer, and challenge students to build sentences — the longest one they can, or as many different ones as possible. Use it to drill word order, practise adjectives and adverbs, or recycle recent vocabulary."
 learning_goals:
   - Students can put words in the correct English order of subject, verb, object, place and time.
   - Students can build grammatically correct sentences from a set of given words.
@@ -40,7 +40,7 @@ lesson_phases:
     - label: "Beat the timer"
       text: "Set a timer of two to three minutes and let students build their sentences on paper or out loud with a partner."
     - label: "Share and score"
-      text: "Students read their best sentence aloud. Award points for length, correct word order and creativity -- the class decides the winner."
+      text: "Students read their best sentence aloud. Award points for length, correct word order and creativity — the class decides the winner."
 info:
   duration_detail: "5 minutes at the end of a lesson, a little longer if you score every sentence"
   differentiation:

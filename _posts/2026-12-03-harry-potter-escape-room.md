@@ -20,7 +20,7 @@ info:
   lesson_url: /harry-potter-escape-room/puzzle-1
   duration_detail: "10-20 minutes, depending on how carefully students read and whether they play solo or as a class"
 episodes_heading: "The Escape"
-episodes_subtitle: "This is the teacher's map -- every puzzle in order. Send students to Puzzle 1 to begin; each puzzle unlocks the next, so their menu only ever shows the puzzles they've already reached."
+episodes_subtitle: "This is the teacher's map — every puzzle in order. Send students to Puzzle 1 to begin; each puzzle unlocks the next, so their menu only ever shows the puzzles they've already reached."
 episodes:
   - label: "1 &middot; The Setting"
     url: /harry-potter-escape-room/puzzle-1

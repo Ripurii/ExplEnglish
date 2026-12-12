@@ -6,7 +6,7 @@ level: A1
 tags: [games, writing, vocabulary, grammar]
 date: 2026-12-12
 duration: 5 min
-intro: "A quick starter or exit exercise that sneaks in new vocabulary or grammar. Put a sentence full of common mistakes on the board and let students find and correct them -- and it makes a great way into a writing lesson, too."
+intro: "A quick starter or exit exercise that sneaks in new vocabulary or grammar. Put a sentence full of common mistakes on the board and let students find and correct them — and it makes a great way into a writing lesson, too."
 learning_goals:
   - "Students can spot common spelling, grammar and vocabulary mistakes in a sentence."
   - "Students can correct mistakes and explain why the correction is right."
@@ -14,7 +14,7 @@ learning_goals:
 lesson_phases:
   phases:
     - label: "Preparation"
-      text: "Write one or more sentences that contain common mistakes -- ideally the ones your class makes most, or errors that use the grammar or vocabulary you are teaching."
+      text: "Write one or more sentences that contain common mistakes — ideally the ones your class makes most, or errors that use the grammar or vocabulary you are teaching."
     - label: "Spot the mistakes"
       text: "Show the sentence and give students a minute to find as many mistakes as they can, alone or in pairs."
     - label: "Correct and explain"

@@ -175,7 +175,7 @@
 (function () {
   var DATA = {{ site.data.hp_escape_room | jsonify }};
   var STAGES = DATA.stages || [];
-  var CAUGHT = DATA.caught_messages || ["Not quite -- try again."];
+  var CAUGHT = DATA.caught_messages || ["Not quite — try again."];
 
   var HOUSES = [
     { id: "gryffindor", label: "Gryffindor", lt: "#f2616f", mid: "#c81e33", dk: "#7c1020", glass: { l: 24.52, t: 15.54, w: 50.48, h: 36.18 } },
@@ -290,7 +290,7 @@
   }
   function win() {
     scoreEl.textContent = closeCalls === 0
-      ? "A flawless escape -- not a single close call. Pure stealth!"
+      ? "A flawless escape — not a single close call. Pure stealth!"
       : "You made it back with " + closeCalls + " close call" + (closeCalls === 1 ? "" : "s") + ".";
     pending = pointsFor(closeCalls);
     earnedEl.textContent = "⚡ You earned " + pending + " HousePoint" + (pending === 1 ? "" : "s") + "!";
@@ -381,7 +381,7 @@
     if (pending > 0) {
       awardBox.hidden = false;
       awardBtns.hidden = false;
-      awardText.textContent = "You earned " + pending + " HousePoint" + (pending === 1 ? "" : "s") + " -- send them to your House:";
+      awardText.textContent = "You earned " + pending + " HousePoint" + (pending === 1 ? "" : "s") + " — send them to your House:";
       awardBtns.innerHTML = "";
       HOUSES.forEach(function (h) {
         var b = document.createElement("button");

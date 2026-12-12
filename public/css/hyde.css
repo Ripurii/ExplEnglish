@@ -2041,7 +2041,7 @@ a.lesson-episode-button-secondary:hover {
  * Edgar Allan Poe Bingo (gothic question-caller wheel)
  *
  * A dark, candlelit "stage" that sits inside an otherwise normal lesson
- * page -- same trick as .house-sorter, just with a Poe palette instead of
+ * page — same trick as .house-sorter, just with a Poe palette instead of
  * a starfield. Everything is scoped under .poe-bingo so it never touches
  * the rest of the site.
  */

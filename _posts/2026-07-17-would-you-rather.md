@@ -20,5 +20,5 @@ lesson_phases:
       text: "Ask a few students to respond to or challenge someone else's reasoning, or take a class vote on which option wins."
 info:
   lesson_url: /would-you-rather/lesson-1
-  duration_detail: "5-15 minutes -- works well as a warm-up or filler activity"
+  duration_detail: "5-15 minutes — works well as a warm-up or filler activity"
 ---

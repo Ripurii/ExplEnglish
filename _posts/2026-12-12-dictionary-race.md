@@ -6,7 +6,7 @@ level: A1
 tags: [vocabulary, games, tools]
 date: 2026-12-12
 duration: 5 min
-intro: "A warm-up for any test where students may use a dictionary. Call out ten words and race to look them up -- the fastest to find them all wins. A great way to sharpen dictionary skills before they count."
+intro: "A warm-up for any test where students may use a dictionary. Call out ten words and race to look them up — the fastest to find them all wins. A great way to sharpen dictionary skills before they count."
 learning_goals:
   - "Students can look up words in a dictionary quickly and accurately."
   - "Students can use alphabetical order and guide words to find entries fast."
@@ -14,7 +14,7 @@ learning_goals:
 lesson_phases:
   phases:
     - label: "Preparation"
-      text: "Choose ten words -- ideally exam words, or words that test dictionary tricks such as irregular verbs or conjugations. Decide whether you will referee, or have students note the page numbers (handy if everyone has the same dictionary)."
+      text: "Choose ten words — ideally exam words, or words that test dictionary tricks such as irregular verbs or conjugations. Decide whether you will referee, or have students note the page numbers (handy if everyone has the same dictionary)."
     - label: "Race"
       text: "Read the words aloud or show them. Students, alone or in groups, look them up as fast as they can and write down the meaning or the page number."
     - label: "Check and win"

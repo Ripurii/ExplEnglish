@@ -14,7 +14,7 @@ matter, then update this file.
 
 - [x] Quick activities (A1, one page each, same format as Vocabulary Bingo):
   - [x] Correcting Mistakes — starter/exit: correct a sentence of common mistakes
-  - [x] Scrabble — board crossword-style word-connection game for points
+  - [x] Vocabulary Scrabble — board crossword-style word-connection game for points
   - [x] Damaged Property — repair-shop guessing role-play (cross-curricular: Arts/Drama)
   - [x] Yesn't — speaking game: answer without saying "yes" or "no"
   - [x] Dictionary Race — warm-up race to look up ten words

@@ -777,10 +777,10 @@ layout: default
         navigator.clipboard.writeText(text).then(function () {
           status.textContent = 'Copied! Paste your answers into an email to send to your teacher.';
         }, function () {
-          status.textContent = 'Could not copy automatically -- please select and copy the answers manually.';
+          status.textContent = 'Could not copy automatically — please select and copy the answers manually.';
         });
       } else {
-        status.textContent = 'Copying isn\'t supported in this browser -- please select and copy the answers manually.';
+        status.textContent = 'Copying isn\'t supported in this browser — please select and copy the answers manually.';
       }
     });
   }
