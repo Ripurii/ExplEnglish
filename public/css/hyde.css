@@ -1053,6 +1053,22 @@ a.lesson-row:hover {
 .lesson-video-block--framed .lesson-video-extra-exercises {
   margin: 1rem 0 0;
 }
+/* HP lessons: the question card matches the galaxy background instead of cream
+   (the answer textareas stay light cream for writing in). */
+.lesson-video-block--framed .lesson-exercise-card {
+  background-color: rgba(45, 33, 71, .6);
+  border: 1px solid #5a4a7e;
+  color: #e9e0cf;
+}
+.lesson-video-block--framed .lesson-exercise-label {
+  color: #ddb85a;
+}
+.lesson-video-block--framed .lesson-exercise-number,
+.lesson-video-block--framed .lesson-exercise-instructions,
+.lesson-video-block--framed .lesson-subquestion-text,
+.lesson-video-block--framed .lesson-answer-label {
+  color: #ece6f7;
+}
 
 .video-tag {
   display: inline-block;
