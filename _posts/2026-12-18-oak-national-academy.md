@@ -8,6 +8,7 @@ date: 2026-12-18
 website_link:
   label: "Visit Oak National Academy"
   url: "https://www.thenational.academy/"
+lessons_using: true
 ---
 
 Oak National Academy is a free, publicly funded online classroom from England. It offers thousands of ready-made lessons across every subject and age group, from the early years up to Year 11. Each lesson is built around a teaching video, a slide deck, a worksheet and short quizzes. Almost everything can be viewed without signing in, and a free teacher account lets you download and adapt the resources.
