@@ -63,6 +63,19 @@ matter, then update this file.
       self-assessment stays in Dutch (grading grid + self-reflection checklist);
       everything else English. The writing-guide intro + paragraph-structure table
       (booklet p2) are still Dutch — left as-is for now (teaching scaffolding).
+- [x] Tool one-pagers (Oak-style single pages: intro, "How to use it in your lessons",
+      "Good to know", a Visit button, and a bottom "Lessons using …" divider section with a
+      "Lessons coming soon" placeholder, ready to wire to real lessons as they're built):
+  - [x] Oak National Academy — tools / cross-curricular / lesson-series (B1)
+  - [x] Actionbound — tools / digital-tools / cross-curricular (A2)
+  - [x] Blooket — tools / digital-tools / vocabulary / games (A1)
+  - [x] EDpuzzle — tools / digital-tools (B1)
+  - [x] ELLLO — tools / digital-tools / listening (B1)
+  - [x] The Fable Cottage — tools / digital-tools / reading / short-stories (A2)
+  - [x] Wizer.me — tools / digital-tools (B1)
+  - [x] The Noun Project — tools / digital-tools / vocabulary (A1)
+  - [x] Layout: new bottom `lessons_using` block (faint grey section-divider) in post.html
+  - [x] Dated all eight to their real publish date so they surface on the Latest page
 
 ## Ongoing
 
@@ -94,14 +107,17 @@ matter, then update this file.
   - [x] Science — Barbecue Science, Synesthesia, Biofilm, The Five-Second Rule, Toast, Junk DNA, Radioactive Dating, Baking Bread, Boomerangs, Male and Female Brains, Hunger, Muscle Cramps, Hives, Food Preservation, Noise Headaches, Weather Forecasts: booklet + answer key each
   - [x] History — Roman Law, Tudor Beauty, Traditional Healers, The American GI, Typewriters, Greek Theatre, The Victorian Maid, The White Flag, The Mexican Revolution, The Blitz, The Origins of Pubs, Anderson Shelters, Early Drones, Language Loss, Democratic Elections, Early Firefighters, The Black Hawk: booklet + answer key each
 
+- [ ] The Tell-Tale Heart — Edgar Allan Poe short-story unit, reworked into a 3-part
+      "Trial of the Narrator" series (B1+/B2) ending in a mock-trial capstone. Concept +
+      lesson/phase overview drafted; plan being edited with the teacher before building.
+      Xe Sands public-domain audio (CC BY-NC-ND) chosen for the reading. Materials to be
+      built in a dark, Poe-gothic style synced to the site (crows / gothic touches).
+      Old single-lesson draft + its PDFs removed — rebuilding from the new plan.
+
 ## Not started (stub pages, "Content coming soon")
 
-- [ ] Actionbound
 - [ ] Blind Drawing
-- [ ] Blooket
 - [ ] Conversation Cards
-- [ ] EDpuzzle
-- [ ] ELLLO
 - [ ] Escape Rooms
 - [ ] Exit Ticket
 - [ ] Flipped Classroom
@@ -111,8 +127,7 @@ matter, then update this file.
 - [ ] National Geographic 101
 - [ ] National Geographic Voices
 - [ ] Paper Plane
-- [ ] The FableCottage (short stories)
+- [ ] The FableCottage (short-story lessons that use the site — tool page itself is done)
 - [ ] Sherlock Holmes Riddles
 - [ ] Ted-Ed
-- [ ] The Noun Project
 - [ ] TikTokTut
