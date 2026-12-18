@@ -4,7 +4,7 @@ title: "The Noun Project"
 status: "finished"
 tags: [tools, digital-tools, vocabulary]
 level: A1
-date: 2026-07-17
+date: 2026-12-18
 website_link:
   label: "Visit The Noun Project"
   url: "https://thenounproject.com/"

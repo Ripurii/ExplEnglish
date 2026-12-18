@@ -4,7 +4,7 @@ title: "Actionbound"
 status: "finished"
 tags: [tools, digital-tools, cross-curricular]
 level: A2
-date: 2026-07-17
+date: 2026-12-18
 website_link:
   label: "Visit Actionbound"
   url: "https://actionbound.com/"
