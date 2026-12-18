@@ -428,6 +428,23 @@ layout: default
 </div>
 {% endif %}
 
+{% if page.lessons_using %}
+<div class="section-divider">
+  <span class="section-divider-label">Lessons using {{ page.lessons_using.name | default: page.title }}</span>
+  <span class="section-divider-line"></span>
+</div>
+<div class="lesson-prose">
+  {% if page.lessons_using.items %}
+  <div class="lesson-pill-group">
+    {% for item in page.lessons_using.items %}<a class="lesson-pill" href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ site.baseurl }}{{ item.url }}{% endif %}">{{ item.label }}</a>{% endfor %}
+  </div>
+  {% else %}
+  <p>Lessons on this site that use {{ page.lessons_using.name | default: page.title }} will be linked here as they are added.</p>
+  <span class="lesson-pill lesson-pill-placeholder">Lessons coming soon</span>
+  {% endif %}
+</div>
+{% endif %}
+
 {% if page.prior_knowledge or page.videos %}
 <div class="section-divider">
   <span class="section-divider-line"></span>
