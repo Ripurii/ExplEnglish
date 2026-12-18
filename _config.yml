@@ -16,3 +16,7 @@ author:
   name:           'ExplEnglish'
 
 paginate:         5
+
+# Plugins
+plugins:
+  - jekyll-redirect-from

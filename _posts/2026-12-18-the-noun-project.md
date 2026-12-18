@@ -5,6 +5,8 @@ status: "finished"
 tags: [tools, digital-tools, vocabulary]
 level: A1
 date: 2026-12-18
+redirect_from:
+  - /2026/07/17/the-noun-project/
 website_link:
   label: "Visit The Noun Project"
   url: "https://thenounproject.com/"
